@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一张版画遇见老村 · 六格漫画 | 龙华区青少年科创大赛 赛道一</title>
+<style>
+:root{
+  --paper:#F2EBDC; --ink:#191613; --ink-soft:#5A544A; --blue:#2B5C8F; --verm:#B23A2B;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#CDC4B0;color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;}
+.sheet{max-width:1020px;margin:0 auto;background:var(--paper);padding:34px 38px 26px;box-shadow:0 12px 44px rgba(0,0,0,.24)}
+header.top{border-bottom:3px double var(--ink);padding-bottom:16px;margin-bottom:22px;position:relative}
+.kicker{font-size:12.5px;letter-spacing:.2em;color:var(--blue);margin:0 0 10px;font-weight:700}
+h1{font-family:"Songti SC","STSong","SimSun",serif;font-size:33px;margin:0 0 10px;line-height:1.28;font-weight:700}
+.sub{font-size:15px;color:var(--ink-soft);margin:0;line-height:1.75;max-width:72ch}
+.meta{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 20px;font-size:13px;color:var(--ink-soft)}
+.meta b{color:var(--ink);font-weight:600}
+.seal{position:absolute;right:2px;top:4px;width:76px;height:76px;border:3px solid var(--verm);border-radius:4px;
+  color:var(--verm);display:flex;align-items:center;justify-content:center;
+  font-family:"Songti SC","STSong",serif;font-size:23px;line-height:1.02;text-align:center;
+  transform:rotate(-7deg);letter-spacing:.04em;opacity:.9}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 18px}
+.panel{break-inside:avoid;page-break-inside:avoid}
+.frame{position:relative;border:2.5px solid var(--ink);background:#fff;box-shadow:3px 3px 0 rgba(25,22,19,.13)}
+.frame svg{display:block;width:100%;height:auto}
+.no{position:absolute;left:-2px;top:-2px;background:var(--ink);color:var(--paper);font-size:12.5px;font-weight:700;
+  padding:3px 10px;letter-spacing:.08em}
+.cap{margin-top:9px;border:2px solid var(--ink);background:#FBF7EC;border-radius:3px;padding:9px 13px;
+  font-size:15px;line-height:1.7}
+.cap .sp{display:block;font-size:11.5px;color:var(--ink-soft);letter-spacing:.03em;margin-top:5px}
+.cap b{color:var(--blue)}
+.foot{margin-top:26px;border-top:2px solid var(--ink);padding-top:14px;font-size:13px;color:var(--ink-soft);line-height:1.9}
+.foot h2{font-size:15px;margin:0 0 9px;color:var(--ink)}
+.foot ol{margin:0;padding-left:20px}
+.foot li{margin-bottom:4px}
+svg .bub{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:18px;fill:#191613}
+svg .bub2{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:15px;fill:#191613}
+svg .lbl{font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;font-size:14px;fill:#191613}
+@media print{
+  body{background:#fff}
+  .sheet{box-shadow:none;max-width:none;padding:0}
+  .grid{gap:14px 14px}
+  .frame{box-shadow:none}
+}
+@media (max-width:820px){.grid{grid-template-columns:1fr}.sheet{padding:22px 18px}h1{font-size:26px}.seal{width:62px;height:62px;font-size:18px}}
+</style>
+</head>
+<body>
+<main class="sheet">
+<header class="top">
+  <div class="seal">龙华<br>版画</div>
+  <p class="kicker">数智启航 · AI筑梦　龙华区青少年科创大赛　赛道一 · AI 创作</p>
+  <h1>一张版画遇见老村</h1>
+  <p class="sub">一张有眼睛的小纸片走进观澜版画村：从客家老屋出发，看见版画从画稿、刻版到印制的一步步，最后邀请同龄人用自己的视角画下龙华。</p>
+  <div class="meta">
+    <span><b>作品形式</b>　六格漫画（练习稿）</span>
+    <span><b>题材</b>　观澜版画村 · 客家古村</span>
+    <span><b>画风</b>　黑白木刻线条 + 靛蓝</span>
+    <span><b>作者</b>　＿＿＿＿</span>
+    <span><b>年级</b>　＿＿＿</span>
+  </div>
+</header>
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true" focusable="false"><defs>
+  <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#191613" stroke-width="1.3" opacity=".5"/></pattern>
+  <pattern id="hatchDense" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="5" stroke="#191613" stroke-width="1.1" opacity=".42"/></pattern>
+  <pattern id="blueHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)">
+    <line x1="0" y1="0" x2="0" y2="8" stroke="#2B5C8F" stroke-width="1.7" opacity=".45"/></pattern>
+
+  <g id="pkBody" stroke="#191613" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 38 h22 a13 13 0 0 1 13 13 v22 a13 13 0 0 1 -13 13 h-22 Z" fill="#2B5C8F"/>
+    <path d="M73 38 v-9 a10 10 0 0 1 10 10" fill="none" stroke="#2B5C8F" stroke-width="3.8"/>
+    <rect x="64" y="52" width="24" height="10" rx="5" fill="#1C3F66" stroke="none"/>
+    <path d="M24 30 C24 19 32 14 52 14 H64 L78 28 V104 C78 114 70 118 52 118 C32 118 24 114 24 104 Z" fill="#F8F3E6"/>
+    <path d="M64 14 L78 28 L64 28 Z" fill="#D3C29E"/>
+    <ellipse cx="40" cy="60" rx="6.2" ry="7.6" fill="#191613" stroke="none"/>
+    <ellipse cx="63" cy="60" rx="6.2" ry="7.6" fill="#191613" stroke="none"/>
+    <circle cx="42.2" cy="57.4" r="2.1" fill="#F8F3E6" stroke="none"/>
+    <circle cx="65.2" cy="57.4" r="2.1" fill="#F8F3E6" stroke="none"/>
+    <path d="M46 78 q5.5 5.5 11 0" fill="none"/>
+    <path d="M44 117 l-4 13 M60 117 l4 13" fill="none"/>
+  </g>
+
+  <symbol id="pk" viewBox="0 0 100 140">
+    <g stroke="#191613" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M27 76 L14 96"/><path d="M79 78 L92 95"/></g>
+    <use href="#pkBody"/></symbol>
+
+  <symbol id="pkLook" viewBox="0 0 100 140">
+    <g stroke="#191613" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M27 76 L14 96"/><path d="M79 70 L94 50"/><circle cx="96" cy="47" r="3.6" fill="#F8F3E6"/></g>
+    <use href="#pkBody"/></symbol>
+
+  <symbol id="pkWalk" viewBox="0 0 100 140">
+    <g stroke="#191613" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M27 76 L12 90"/><path d="M79 74 L93 88"/></g>
+    <use href="#pkBody"/>
+    <path d="M40 129 l-9 5 M64 129 l10 4" fill="none" stroke="#191613" stroke-width="2.4" stroke-linecap="round"/></symbol>
+
+  <symbol id="pkCheer" viewBox="0 0 100 140">
+    <g stroke="#191613" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M27 74 L9 50"/><path d="M79 74 L97 50"/>
+      <circle cx="7" cy="47" r="3.6" fill="#F8F3E6"/><circle cx="99" cy="47" r="3.6" fill="#F8F3E6"/></g>
+    <use href="#pkBody"/></symbol>
+
+  <symbol id="house" viewBox="0 0 100 130">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M1 58 L17 24 H83 L99 58 Z" fill="#D6C7A4"/>
+      <path d="M1 58 L17 24 H83 L99 58 Z" fill="url(#hatchDense)" opacity=".45"/>
+      <path d="M11 124 V54 C11 24 89 24 89 54 V124 Z" fill="#EFE5CE"/>
+      <g fill="none" stroke-width="1.2" opacity=".7">
+        <path d="M18 52 C18 32 82 32 82 52"/><path d="M29 52 C29 36 71 36 71 52"/><path d="M41 52 C41 40 59 40 59 52"/></g>
+      <path d="M77 30 C88 36 89 46 89 54 V124 H77 Z" fill="url(#hatchDense)" opacity=".45"/>
+      <path d="M39 124 V98 q11 -13 22 0 V124 Z" fill="#BFA87E"/>
+      <g fill="#CFE0EF" stroke-width="1.8">
+        <rect x="19" y="74" width="15" height="14"/><rect x="66" y="74" width="15" height="14"/></g>
+      <g fill="none" stroke-width="1.1"><path d="M26 74 v14 M19 81 h15"/><path d="M73 74 v14 M66 81 h15"/></g>
+    </g></symbol>
+
+  <symbol id="houseRow" viewBox="0 0 320 134">
+    <use href="#house" x="0" y="0" width="106" height="132"/>
+    <use href="#house" x="106" y="3" width="106" height="132"/>
+    <use href="#house" x="212" y="1" width="106" height="132"/>
+  </symbol>
+
+  <symbol id="pond" viewBox="0 0 320 130">
+    <g stroke="#191613" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M20 70 C40 30 110 12 180 20 C250 28 300 48 296 74 C292 100 226 116 152 112 C78 108 2 100 20 70 Z" fill="#D5E4F1"/>
+      <path d="M20 70 C40 30 110 12 180 20 C250 28 300 48 296 74 C292 100 226 116 152 112 C78 108 2 100 20 70 Z" fill="url(#blueHatch)" opacity=".5"/>
+      <g fill="none" stroke="#2B5C8F" stroke-width="1.8" opacity=".9">
+        <path d="M74 64 q24 -8 48 0"/><path d="M104 86 q28 -9 56 0"/><path d="M156 46 q22 -7 44 0"/><path d="M186 100 q26 -8 52 0"/></g>
+      <g fill="#EFE5CE" stroke-width="2">
+        <path d="M46 52 c14 -12 30 -10 34 2 c-16 8 -28 6 -34 -2Z"/><path d="M250 84 c12 -10 26 -8 29 2 c-14 7 -24 5 -29 -2Z"/></g>
+      <path d="M92 34 q10 -14 24 -12" fill="none" stroke-width="1.6" opacity=".8"/>
+      <path d="M92 34 q10 -14 24 -12" fill="none" stroke-width="1.6" opacity=".8" transform="translate(178 46)"/>
+    </g></symbol>
+
+  <symbol id="well" viewBox="0 0 110 90">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 34 h82 l-8 46 h-66 Z" fill="#E6DAC0"/>
+      <path d="M14 34 h82 l-8 46 h-66 Z" fill="url(#hatchDense)" opacity=".35"/>
+      <ellipse cx="55" cy="34" rx="41" ry="15" fill="#E6DAC0"/>
+      <ellipse cx="55" cy="34" rx="29" ry="9" fill="#2A2723"/>
+      <path d="M22 52 h18 M44 52 h18 M68 52 h16 M26 66 h16 M48 66 h16 M68 66 h12" fill="none" stroke-width="1.2"/>
+    </g></symbol>
+
+  <symbol id="tower" viewBox="0 0 100 170">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M16 162 V30 q34 -22 68 0 V162 Z" fill="#EDE2C9"/>
+      <path d="M16 162 V30 q34 -22 68 0 V162 Z" fill="url(#hatchDense)" opacity=".26"/>
+      <g fill="#CFE0EF" stroke-width="1.8">
+        <rect x="40" y="46" width="11" height="15"/><rect x="40" y="86" width="11" height="15"/><rect x="40" y="126" width="11" height="15"/></g>
+      <path d="M12 162 h76" fill="none" stroke-width="2.6"/>
+    </g></symbol>
+
+  <symbol id="tree" viewBox="0 0 100 140">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M46 138 L48 82 M48 100 L34 88 M48 108 L64 94" fill="none"/>
+      <path d="M50 14 c18 0 30 14 30 30 c0 18 -14 30 -30 30 c-16 0 -28 -12 -28 -30 c0 -16 12 -30 28 -30Z" fill="#E4E9D6"/>
+      <path d="M50 14 c18 0 30 14 30 30 c0 18 -14 30 -30 30 c-16 0 -28 -12 -28 -30 c0 -16 12 -30 28 -30Z" fill="url(#hatch)" opacity=".4"/>
+    </g></symbol>
+
+  <symbol id="plate" viewBox="0 0 120 100">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M8 78 L96 62 L108 88 L20 104 Z" fill="#D9C9A4"/>
+      <g fill="none" stroke-width="1.5" opacity=".9">
+        <path d="M26 76 q10 -16 26 -10 q14 6 4 18"/><path d="M58 70 q10 -14 24 -8"/><path d="M34 84 q14 -12 28 -6"/></g>
+      <path d="M96 62 L108 88 L108 78 L96 54 Z" fill="#BFA97E"/>
+    </g></symbol>
+
+  <symbol id="brayer" viewBox="0 0 120 70">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="14" y="26" width="54" height="22" rx="7" fill="#3A3530"/>
+      <path d="M68 30 L96 22 L104 32 L74 42 Z" fill="#E7DCC3"/>
+      <path d="M22 26 v22 M42 26 v22 M60 26 v22" fill="none" stroke="#F2EBDC" stroke-width="1.4" opacity=".7"/>
+    </g></symbol>
+
+  <symbol id="gouge" viewBox="0 0 120 60">
+    <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M14 34 L74 18" fill="none" stroke-width="7"/>
+      <path d="M74 18 L104 8 L96 26 Z" fill="#CFCFCF"/>
+    </g></symbol>
+
+  <symbol id="printFrame" viewBox="0 0 120 140">
+    <g stroke="#191613" stroke-width="2.4" stroke-linejoin="round">
+      <rect x="4" y="4" width="112" height="132" fill="#FBF7EC"/>
+      <rect x="16" y="16" width="88" height="96" fill="#F2EBDC" stroke-width="1.4"/>
+      <g fill="none" stroke-width="1.6" opacity=".85">
+        <path d="M28 92 q16 -30 34 -18 q16 10 30 -12"/><path d="M28 100 h60"/>
+        <path d="M44 52 a14 14 0 1 1 .1 0"/></g>
+      <path d="M28 44 h60" fill="none" stroke-width="1.4" opacity=".6"/>
+    </g></symbol>
+
+  <symbol id="person" viewBox="0 0 100 150">
+    <g stroke="#191613" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M34 68 L18 104" fill="none"/>
+      <path d="M70 68 L86 102" fill="none"/>
+      <circle cx="17" cy="106" r="4" fill="#EFE5CE"/><circle cx="87" cy="104" r="4" fill="#EFE5CE"/>
+      <path d="M28 150 C28 96 34 54 52 54 C70 54 76 96 76 150 Z" fill="#B79367"/>
+      <path d="M28 150 C28 96 34 54 52 54 C70 54 76 96 76 150 Z" fill="url(#hatchDense)" opacity=".28"/>
+      <path d="M43 58 q9 7 18 0" fill="none" stroke-width="1.5" opacity=".6"/>
+      <circle cx="52" cy="28" r="15" fill="#EFE5CE"/>
+      <path d="M37 24 q3 -16 15 -16 q13 0 16 16 q-4 -7 -16 -7 q-11 0 -15 7Z" fill="#191613" stroke="none"/>
+      <circle cx="47" cy="29" r="1.7" fill="#191613" stroke="none"/>
+    </g></symbol>
+</defs></svg>
+<div class="grid">
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 1 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="小纸片站在村口，望见客家老屋与半月池塘">
+      <rect width="600" height="400" fill="#F2EBDC"/>
+      <path d="M0 152 C60 138 122 146 190 120 C254 96 320 94 382 102 C452 86 524 110 600 100 V178 H0Z" fill="#DCD0B4" stroke="#191613" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M0 152 C60 138 122 146 190 120 C254 96 320 94 382 102 C452 86 524 110 600 100 V178 H0Z" fill="url(#hatch)" opacity=".33"/>
+      <g stroke="#191613" stroke-width="1.5" fill="none" opacity=".6">
+        <path d="M330 46 h74"/><path d="M346 58 h42"/>
+        <path d="M452 32 h62"/><path d="M464 44 h36"/>
+      </g>
+      <rect x="0" y="176" width="600" height="224" fill="#EDE3CE"/>
+      <path d="M0 176 H600" stroke="#191613" stroke-width="1.6"/>
+      <use href="#houseRow" x="266" y="158" width="318" height="124"/>
+      <path d="M266 282 h318 l14 12 H254Z" fill="url(#hatchDense)" opacity=".45"/>
+      <use href="#pond" x="288" y="248" width="300" height="122"/>
+      <path d="M108 400 C168 356 214 320 268 282 L296 282 C240 322 200 358 156 400Z" fill="#E2D5B8" stroke="#191613" stroke-width="1.6" stroke-linejoin="round"/>
+      <g stroke="#191613" stroke-width="1.1" opacity=".5" fill="none">
+        <path d="M150 372 L172 374"/><path d="M182 338 L208 340"/><path d="M214 308 L240 310"/>
+      </g>
+      <ellipse cx="108" cy="392" rx="35" ry="7" fill="#191613" opacity=".13"/>
+      <use href="#pkLook" x="46" y="230" width="120" height="168"/>
+      <g class="bub">
+        <path d="M126 196 h122 a18 18 0 0 1 18 18 v30 a18 18 0 0 1 -18 18 h-26 l-96 32 12 -32 h-12 a18 18 0 0 1 -18 -18 v-30 a18 18 0 0 1 18 -18 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="187" y="224" text-anchor="middle"><tspan x="187" dy="0">咦？艺术怎么</tspan><tspan x="187" dy="23">住进了老村？</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　观澜版画村的前身是客家古村，改造后保留了客家建筑风貌。
+    <span class="sp">图 1 ｜ 对应提示词 P1-01 ｜ 事实依据：龙华政府在线《观澜版画村》</span>
+  </figcaption>
+</figure>
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 2 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="小纸片走进排屋之间的巷子，看见古井和碉楼">
+      <rect width="600" height="400" fill="#F2EBDC"/>
+      <path d="M186 128 C246 100 306 96 372 110 L414 158 L186 158Z" fill="#DCD0B4" stroke="#191613" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M186 128 C246 100 306 96 372 110 L414 158 L186 158Z" fill="url(#hatch)" opacity=".3"/>
+      <path d="M0 96 L172 138 V262 L0 330Z" fill="#E9DEC4" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M0 96 L172 138 V262 L0 330Z" fill="url(#hatch)" opacity=".26"/>
+      <path d="M600 96 L428 138 V262 L600 330Z" fill="#E9DEC4" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M600 96 L428 138 V262 L600 330Z" fill="url(#hatchDense)" opacity=".42"/>
+      <g fill="#CFE0EF" stroke="#191613" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M24 102 L62 111 L62 157 L24 148 Z"/>
+        <path d="M100 120 L140 130 L140 176 L100 166 Z"/>
+        <path d="M448 133 L490 123 L490 167 L448 177 Z"/>
+        <path d="M520 116 L566 104 L566 154 L520 166 Z"/>
+      </g>
+      <g stroke="#191613" stroke-width="1.3" fill="none" opacity=".85">
+        <path d="M24 125 L62 134"/><path d="M43 105 L43 151"/>
+        <path d="M100 143 L140 153"/><path d="M120 122 L120 169"/>
+        <path d="M448 155 L490 145"/><path d="M469 129 L469 171"/>
+        <path d="M520 141 L566 129"/><path d="M543 111 L543 160"/>
+      </g>
+      <path d="M172 138 L428 138 L428 262 L600 400 L0 400 L172 262Z" fill="#E2D5B8"/>
+      <path d="M172 138 L428 138 L428 262 L600 400 L0 400 L172 262Z" fill="none" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <g stroke="#191613" stroke-width="1.1" fill="none" opacity=".5">
+        <path d="M120 300 L210 296"/><path d="M160 336 L266 330"/><path d="M96 372 L188 366"/>
+        <path d="M340 300 L470 304"/><path d="M306 338 L436 344"/><path d="M356 374 L462 380"/>
+      </g>
+      <g stroke="#191613" stroke-width="1.6" fill="none" opacity=".55">
+        <path d="M60 190 L140 206"/><path d="M430 190 L470 176"/><path d="M40 250 L130 262"/>
+      </g>
+      <g stroke="#191613" stroke-width="1.2" fill="none" opacity=".3">
+        <path d="M34 108 V320"/><path d="M78 122 V308"/><path d="M122 133 V296"/>
+        <path d="M566 106 V322"/><path d="M522 119 V306"/><path d="M478 131 V290"/></g>
+      <g stroke="#191613" stroke-width="2.2" stroke-linecap="round" fill="none">
+        <path d="M40 168 L146 189"/><path d="M460 186 L562 166"/></g>
+      <g stroke="#191613" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M58 186 L80 191 L80 232 q-11 9 -22 0Z" fill="#EFE5CE"/>
+        <path d="M490 180 L514 174 L514 216 q-12 9 -24 0Z" fill="#EFE5CE"/></g>
+      <path d="M58 307 L94 293 L94 209 L58 200 Z" fill="#C8B183" stroke="#191613" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M74 214 V298" fill="none" stroke="#191613" stroke-width="1.2" opacity=".6"/>
+      <use href="#tower" x="268" y="32" width="78" height="128"/>
+      <use href="#well" x="278" y="250" width="76" height="62"/>
+      <ellipse cx="136" cy="368" rx="36" ry="7" fill="#191613" opacity=".13"/>
+      <use href="#pkWalk" x="74" y="196" width="124" height="174"/>
+      <g class="bub">
+        <path d="M424 42 h116 a16 16 0 0 1 16 16 v40 a16 16 0 0 1 -16 16 h-50 l-56 26 12 -26 h-22 a16 16 0 0 1 -16 -16 v-40 a16 16 0 0 1 16 -16 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="482" y="72" text-anchor="middle"><tspan x="482" dy="0">这里原来是</tspan><tspan x="482" dy="22">一个客家古村</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　排屋连成一片，圆弧形的山墙是客家民居最醒目的记号。
+    <span class="sp">图 2 ｜ 对应提示词 P1-02 ｜ 画面为艺术化想象，非现场照片</span>
+  </figcaption>
+</figure>
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 3 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="版画工作台：创作者对照画稿，在版材上刻画图案">
+      <rect width="600" height="400" fill="#EDE3CE"/>
+      <path d="M0 300 H600 V400 H0Z" fill="#DCCFB2"/>
+      <path d="M0 300 H600" stroke="#191613" stroke-width="1.6"/>
+      <g opacity=".95">
+        <use href="#printFrame" x="24" y="30" width="92" height="108"/>
+        <use href="#printFrame" x="132" y="46" width="92" height="108"/>
+      </g>
+      <use href="#person" x="410" y="104" width="134" height="224"/>
+      <path d="M26 258 H574 L600 300 H0Z" fill="#CBA97C" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <g stroke="#191613" stroke-width="1.1" opacity=".45" fill="none">
+        <path d="M26 258 L0 300"/><path d="M190 258 L188 300"/><path d="M360 258 L378 300"/><path d="M520 258 L560 300"/></g>
+      <path d="M0 300 H600 V330 H0Z" fill="#B08F63" stroke="#191613" stroke-width="1.8"/>
+      <path d="M392 268 L528 268 L546 292 L372 292 Z" fill="#FBF7EC" stroke="#191613" stroke-width="1.7" stroke-linejoin="round"/>
+      <g stroke="#191613" stroke-width="1.2" fill="none" opacity=".75">
+        <path d="M408 274 q16 -12 32 -2 q14 10 26 -6"/><path d="M404 286 h52"/></g>
+      <g stroke="#191613" stroke-width="1.9" fill="#FBF7EC" stroke-linejoin="round">
+        <path d="M410 254 q-14 -2 -16 10 q-2 10 12 12 q10 2 12 -8 q2 -8 -8 -14Z"/>
+        <path d="M528 252 q14 -2 16 10 q2 10 -12 12 q-10 2 -12 -8 q-2 -8 8 -14Z"/></g>
+      <use href="#plate" x="116" y="228" width="134" height="84"/>
+      <use href="#gouge" x="164" y="250" width="116" height="44" transform="rotate(-9 222 272)"/>
+      <ellipse cx="56" cy="272" rx="30" ry="12" fill="#F2EBDC" stroke="#191613" stroke-width="2"/>
+      <ellipse cx="56" cy="270" rx="23" ry="8" fill="#26221E" stroke="#191613" stroke-width="1.6"/>
+      <use href="#pkLook" x="278" y="166" width="100" height="140"/>
+      <g class="bub">
+        <path d="M406 34 h142 a16 16 0 0 1 16 16 v40 a16 16 0 0 1 -16 16 h-54 l-58 26 12 -26 h-42 a16 16 0 0 1 -16 -16 v-40 a16 16 0 0 1 16 -16 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="466" y="64" text-anchor="middle"><tspan x="466" dy="0">后来，版画艺术</tspan><tspan x="466" dy="22">来到这里</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　2006 年，龙华区与相关机构签署版画基地建设合作意向书；2007 年基地正式挂牌。
+    <span class="sp">图 3 ｜ 对应提示词 P1-03 ｜ 事实依据：龙华政府在线《观澜版画村》</span>
+  </figcaption>
+</figure>
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 4 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="滚筒在版材上上墨，纸上图案一点点出现">
+      <rect width="600" height="400" fill="#E7DCC3"/>
+      <path d="M0 0 H600 V236 C480 250 300 244 0 232Z" fill="#EDE3CE"/>
+      <path d="M30 240 L240 30 H560 L350 240Z" fill="#D9C49B" stroke="#191613" stroke-width="2.4" stroke-linejoin="round"/>
+      <g fill="#26221E">
+        <path d="M150 178 a58 58 0 0 1 108 -46 l-16 30 a36 36 0 0 0 -66 28Z"/>
+        <path d="M262 150 L360 66 L392 82 L296 166Z"/>
+        <path d="M180 208 L330 112 L348 124 L198 220Z"/>
+      </g>
+      <g stroke="#26221E" stroke-width="2.4" fill="none" opacity=".5">
+        <path d="M280 226 a76 76 0 0 1 140 -60"/></g>
+      <use href="#brayer" x="392" y="74" width="136" height="80" transform="rotate(-16 460 114)"/>
+      <path d="M600 6 L528 72 q-7 9 -16 1 q-8 -8 -1 -16 L600 6Z" fill="#EFE5CE" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M514 74 q-18 -1 -21 -13 q-3 -13 11 -17 q14 -4 19 8 q4 14 -9 22Z" fill="#EFE5CE" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M0 236 C200 248 400 244 600 232 V400 H0Z" fill="#CBA97C" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <g stroke="#191613" stroke-width="1.1" opacity=".4" fill="none">
+        <path d="M0 272 C200 282 400 278 600 268"/><path d="M0 320 C200 330 400 326 600 316"/><path d="M0 366 C200 374 400 370 600 360"/></g>
+      <path d="M46 262 L292 262 L318 372 L74 372 Z" fill="#FBF7EC" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <g fill="#26221E">
+        <path d="M96 300 a44 44 0 0 1 80 -36 l-12 24 a26 26 0 0 0 -50 24Z"/>
+        <path d="M104 336 L186 316 L196 328 L114 348Z"/></g>
+      <g stroke="#191613" stroke-width="1.8" fill="none" opacity=".5">
+        <path d="M204 300 a44 44 0 0 1 80 -36"/><path d="M210 336 L292 316"/>
+        <path d="M212 292 L212 350"/></g>
+      <ellipse cx="506" cy="376" rx="30" ry="7" fill="#191613" opacity=".13"/>
+      <use href="#pkLook" x="462" y="240" width="96" height="134"/>
+      <g class="bub">
+        <path d="M328 268 h114 a15 15 0 0 1 15 15 v32 a15 15 0 0 1 -15 15 h-26 l50 20 -12 -20 h-126 a15 15 0 0 1 -15 -15 v-32 a15 15 0 0 1 15 -15 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="385" y="294" text-anchor="middle" style="font-size:17px"><tspan x="385" dy="0">一刀一印，</tspan><tspan x="385" dy="21">图案慢慢出现</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　刻好的版材上墨、压印，纸上就留下墨色和刀痕。
+    <span class="sp">图 4 ｜ 对应提示词 P1-04 ｜ 画面为制作过程的概念示意，不含实际操作指引</span>
+  </figcaption>
+</figure>
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 5 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="老屋改造后的展厅：墙上挂着版画，门洞外仍是客家老屋">
+      <defs><clipPath id="arch5"><path d="M232 310 V196 C232 132 368 132 368 196 V310Z"/></clipPath></defs>
+      <rect width="600" height="400" fill="#EDE3CE"/>
+      <path d="M0 310 H600 V400 H0Z" fill="#DCCFB2"/>
+      <path d="M0 310 H600" stroke="#191613" stroke-width="1.6"/>
+      <g opacity=".95">
+        <use href="#printFrame" x="20" y="36" width="88" height="104"/>
+        <use href="#printFrame" x="470" y="70" width="94" height="110"/>
+      </g>
+      <g clip-path="url(#arch5)">
+        <rect x="220" y="140" width="160" height="175" fill="#D5E4F1"/>
+        <path d="M220 232 C258 206 300 210 340 196 L380 214 V315 H220Z" fill="#DCD0B4" stroke="#191613" stroke-width="1.6"/>
+        <use href="#house" x="236" y="198" width="94" height="120"/>
+        <use href="#tree" x="326" y="202" width="52" height="74"/>
+        <path d="M220 292 H380 V315 H220Z" fill="#DCCFB2" stroke="#191613" stroke-width="1.4"/>
+      </g>
+      <path d="M232 310 V196 C232 132 368 132 368 196 V310" fill="none" stroke="#191613" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M218 314 H382 V330 H218Z" fill="#CBB18A" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+      <use href="#person" x="404" y="160" width="118" height="198"/>
+      <ellipse cx="136" cy="358" rx="32" ry="7" fill="#191613" opacity=".12"/>
+      <use href="#pkLook" x="96" y="224" width="100" height="140"/>
+      <g stroke="#191613" stroke-width="2.2" stroke-linejoin="round">
+        <path d="M26 296 h44 l-5 42 h-34Z" fill="#C9A87E"/>
+        <path d="M28 296 q22 -36 40 0" fill="#DDE4CE" stroke-width="1.8"/></g>
+      <g class="bub">
+        <path d="M38 160 h174 a18 18 0 0 1 18 18 v30 a18 18 0 0 1 -18 18 h-40 l-34 52 12 -52 h-112 a18 18 0 0 1 -18 -18 v-30 a18 18 0 0 1 18 -18 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="125" y="188" text-anchor="middle"><tspan x="125" dy="0">老房子里，</tspan><tspan x="125" dy="23">也有新的创意</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　老屋没有被拆掉，而是变成了创作和展示的空间。
+    <span class="sp">图 5 ｜ 对应提示词 P1-05 ｜ 画面为艺术化想象，展陈细节非实景记录</span>
+  </figcaption>
+</figure>
+
+<figure class="panel">
+  <div class="frame">
+    <span class="no">第 6 格</span>
+    <svg viewBox="0 0 600 400" role="img" aria-label="书桌上摊着画本，小纸片招手邀请读者画出自己眼中的龙华">
+      <rect width="600" height="400" fill="#EDE3CE"/>
+      <g>
+        <rect x="326" y="30" width="248" height="216" fill="#D5E4F1" stroke="#191613" stroke-width="2.6"/>
+        <path d="M326 176 C380 152 430 160 480 140 C520 126 550 140 574 132 V246 H326Z" fill="#DCD0B4" stroke="#191613" stroke-width="1.6"/>
+        <path d="M326 176 C380 152 430 160 480 140 C520 126 550 140 574 132 V246 H326Z" fill="url(#hatch)" opacity=".3"/>
+        <g fill="#E9DEC4" stroke="#191613" stroke-width="1.6">
+          <rect x="352" y="118" width="30" height="78"/><rect x="392" y="96" width="26" height="100"/>
+          <rect x="428" y="126" width="32" height="70"/><rect x="470" y="104" width="24" height="92"/>
+          <rect x="504" y="132" width="30" height="64"/><rect x="540" y="112" width="22" height="84"/>
+        </g>
+        <path d="M336 214 C366 198 400 206 430 192 C462 178 500 192 566 178 V246 H326Z" fill="#DCCFB2"/>
+        <path d="M336 214 C366 198 400 206 430 192 C462 178 500 192 566 178" fill="none" stroke="#191613" stroke-width="1.6"/>
+        <g stroke="#191613" stroke-width="2" fill="none">
+          <path d="M409 30 V246 M491 30 V246 M326 138 H574"/></g>
+        <rect x="326" y="30" width="248" height="216" fill="none" stroke="#191613" stroke-width="3.4"/>
+      </g>
+      <path d="M0 300 H600 V400 H0Z" fill="#CBA97C" stroke="#191613" stroke-width="2"/>
+      <g stroke="#191613" stroke-width="1.1" opacity=".4" fill="none">
+        <path d="M0 332 H600"/><path d="M0 366 H600"/></g>
+      <path d="M160 302 L436 302 L456 392 L140 392 Z" fill="#FBF7EC" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M298 302 L298 392" fill="none" stroke="#191613" stroke-width="1.6"/>
+      <g stroke="#191613" stroke-width="1.7" fill="none" stroke-linejoin="round">
+        <path d="M196 356 q22 -44 56 -22 q22 14 36 -12"/>
+        <path d="M198 332 a22 22 0 0 1 42 -8 l-8 14 a12 12 0 0 0 -24 10Z" fill="#26221E"/></g>
+      <ellipse cx="232" cy="370" rx="34" ry="10" fill="none" stroke="#2B5C8F" stroke-width="1.8"/>
+      <g stroke="#26221E" stroke-width="1.8" fill="none">
+        <path d="M332 348 a26 26 0 0 1 48 -18"/><path d="M332 366 h60"/><path d="M332 332 v52"/></g>
+      <g stroke="#191613" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M450 300 L440 254"/><path d="M468 300 L472 244"/><path d="M486 300 L498 258"/></g>
+      <g fill="#26221E" stroke="#191613" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M433 254 L447 254 L440 232Z"/><path d="M465 244 L479 244 L474 218Z"/><path d="M492 258 L504 258 L500 238Z"/></g>
+      <path d="M438 296 h56 l-7 44 h-42Z" fill="#D5E4F1" stroke="#191613" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="118" cy="298" rx="28" ry="6" fill="#191613" opacity=".13"/>
+      <use href="#pkCheer" x="64" y="160" width="100" height="140"/>
+      <g class="bub">
+        <path d="M172 112 h154 a18 18 0 0 1 18 18 v34 a18 18 0 0 1 -18 18 h-50 l-62 28 14 -28 h-38 a18 18 0 0 1 -18 -18 v-34 a18 18 0 0 1 18 -18 z" fill="#FFFDF7" stroke="#191613" stroke-width="2.2" stroke-linejoin="round"/>
+        <text x="249" y="144" text-anchor="middle"><tspan x="249" dy="0">画下你眼中的</tspan><tspan x="249" dy="24">龙华吧！</tspan></text>
+      </g>
+    </svg>
+  </div>
+  <figcaption class="cap">
+    <b>旁白</b>　轮到你了——用你自己的眼睛，画下你熟悉的龙华。
+    <span class="sp">图 6 ｜ 对应提示词 P1-06 ｜ 背景远景为深圳城市剪影的艺术化概括</span>
+  </figcaption>
+</figure>
+
+</div>
+<section class="foot">
+  <h2>事实依据与说明</h2>
+  <ol>
+    <li>观澜版画村的前身为客家古村，改造后保留了客家建筑风貌；2006 年签署版画基地建设合作意向书，2007 年基地正式挂牌。<br>
+      <span style="color:#7A7266">来源：<a href="https://www.szlhq.gov.cn/zjlh/tslh/yxlh/content/post_4613509.html" style="color:#2B5C8F">龙华政府在线《观澜版画村》</a>（核对日期：2026-12-07）</span></li>
+    <li>画面中的人物、对话、「小纸片」角色、排屋巷道、展陈细节均为艺术创作，不是历史记录，也不是现场照片。</li>
+    <li>本作品为练习稿：画面先用分镜草图确定，再用 AI 工具生成单幅画面，最后由作者排版加字。实际参赛时请把本页的示意图替换成作者本人用 AI 生成的画面，并附上真实的提示词与截图记录。</li>
+  </ol>
+</section>
+<section class="foot">
+  <h2>提交前自查</h2>
+  <ol>
+    <li>六格顺序、每格台词与本目录「提示词与生成记录.md」一致。</li>
+    <li>每一格的画面都留有生成记录（工具名、日期、提示词、筛选理由）。</li>
+    <li>画面里的中文全部由作者在排版软件中手动添加，没有让 AI 直接生成文字。</li>
+    <li>所有事实性表述都与政府网站资料核对过；不确定的一律写成「想象」而不是「事实」。</li>
+    <li>原始文件、可编辑文件、导出文件分别保存一份，提交前确认格式与尺寸符合学校通知要求。</li>
+  </ol>
+</section>
+</main>
+</body>
+</html>
