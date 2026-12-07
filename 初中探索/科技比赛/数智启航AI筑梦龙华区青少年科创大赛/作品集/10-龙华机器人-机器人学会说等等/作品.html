@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>机器人学会说“等等”｜龙华机器人想象故事</title>
+  <style>
+    :root { color-scheme: light; --ink: #294348; --teal: #236a70; --muted: #5c7271; --gold: #d39244; --paper: #fffcf4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #dbece7; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 1120px; margin: 24px auto; padding: 38px 40px 30px; background: var(--paper); box-shadow: 0 16px 48px #274b4529; }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: 18px; border-bottom: 2px solid #a5c9bd; }
+    .eyebrow { color: var(--teal); margin: 0 0 10px; font-size: 12px; letter-spacing: .16em; font-weight: 700; }
+    h1 { margin: 0; font: 700 clamp(29px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; }
+    .intro { max-width: 65ch; margin: 12px 0 0; line-height: 1.75; font-size: 15px; }
+    .mark { flex: 0 0 82px; width: 82px; height: 82px; border: 2px solid #d6a75f; border-radius: 50%; color: #a46726; display: grid; place-items: center; font: 700 16px/1.4 "Songti SC", serif; text-align: center; transform: rotate(8deg); }
+    .question { margin: 17px 0; color: #765b3f; font-size: 14px; line-height: 1.7; }
+    .question strong { color: #ad6928; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; }
+    figure { margin: 0; min-width: 0; break-inside: avoid; }
+    .frame { overflow: hidden; position: relative; aspect-ratio: 29 / 20; border: 1px solid #bdd7cd; border-radius: 4px; background: #edf2e8; }
+    .frame img { position: absolute; width: 204.6%; height: 335.55%; max-width: none; left: -1.2%; top: -1.79%; }
+    .frame img.r { left: -103.4%; }
+    .frame img.m { height: 327.18%; top: -102.24%; }
+    .frame img.b { height: 273.9%; top: -171.6%; }
+    figcaption { display: flex; gap: 8px; margin-top: 8px; font-size: 13px; line-height: 1.65; }
+    .number { flex: 0 0 25px; height: 25px; display: grid; place-items: center; border-radius: 50%; background: #e0f1eb; color: var(--teal); font-weight: 800; font-size: 11px; }
+    figcaption b { display: block; color: var(--teal); font-size: 14px; }
+    footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid #bed5ca; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 4px 0; }
+    button { margin-top: 8px; padding: 8px 14px; border: 0; border-radius: 4px; background: var(--teal); color: white; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 780px) { main { margin: 0; padding: 26px 20px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; print-color-adjust: exact; -webkit-print-color-adjust: exact; } main { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 8px; } h1 { font-size: 29px; } .intro, .question { font-size: 11px; } .mark { display: grid; flex-basis: 60px; width: 60px; height: 60px; font-size: 12px; } .question { margin: 8px 0; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; } figcaption { margin-top: 4px; gap: 5px; font-size: 10px; } figcaption b { font-size: 11px; } .number { flex-basis: 18px; height: 18px; font-size: 9px; } footer { margin-top: 9px; padding-top: 5px; font-size: 9px; } button { display: none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header><div><p class="eyebrow">龙华 · 机器人 / 一个关于判断的想象故事</p><h1>机器人学会说“等等”</h1><p class="intro">一间想象中的龙华创客工作室，一张皱巴巴的纸，让小机器人遇到一道难题。</p></div><div class="mark" aria-hidden="true">先等等<br>再问问</div></header>
+  <p class="question"><strong>想一想：</strong>当机器不确定时，最快的动作，一定是最好的决定吗？</p>
+  <section class="panels" aria-label="六格漫画故事">
+    <figure><div class="frame"><img src="六格插画.png" alt="女孩画设计草稿，小机器人在工作室整理纸片。"></div><figcaption><span class="number">01</span><span><b>工作开始</b>创客工作室里，机器人认真整理纸片。</span></figcaption></figure>
+    <figure><div class="frame"><img class="r" src="六格插画.png" alt="小机器人在纸篓旁发现一团黄色纸，伸出机械臂。"></div><figcaption><span class="number">02</span><span><b>发现纸团</b>它看见纸篓旁的一团纸，伸出手。</span></figcaption></figure>
+    <figure><div class="frame"><img class="m" src="六格插画.png" alt="机器人看到地上的纸团，手停在空中，浮现问号。"></div><figcaption><span class="number">03</span><span><b>等等！</b>机器人不确定那是不是废纸，停住了手。</span></figcaption></figure>
+    <figure><div class="frame"><img class="r m" src="六格插画.png" alt="机器人向女孩示意地上的纸团，女孩抬头看它。"></div><figcaption><span class="number">04</span><span><b>先问一句</b>它询问女孩：“这张纸要扔吗？”</span></figcaption></figure>
+    <figure><div class="frame"><img class="b" src="六格插画.png" alt="女孩展开黄色的纸团，纸上是一幅机器人设计画。"></div><figcaption><span class="number">05</span><span><b>小小反转</b>女孩展开纸团：“这是我的设计草稿！”</span></figcaption></figure>
+    <figure><div class="frame"><img class="r b" src="六格插画.png" alt="女孩将画稿贴在展示板上，并把另一张纸放进纸篓，机器人在旁边等候。"></div><figcaption><span class="number">06</span><span><b>交还判断</b>她收好草稿、处理废纸；机器人学会了等待。</span></figcaption></figure>
+  </section>
+  <footer><p><strong>故事边界：</strong>机器人、工作室、人物、对话和事件均为虚构，不是龙华真实工厂、中试产线或产品功能的记录。</p><p><strong>制作说明：</strong>这是 AI 助手生成插画并排版的练习示例。正式参赛请先确认学校规则，由学生独立创作并如实记录。作者：____________</p><button type="button" onclick="window.print()">打印或保存为 PDF</button></footer>
+</main>
+</body>
+</html>

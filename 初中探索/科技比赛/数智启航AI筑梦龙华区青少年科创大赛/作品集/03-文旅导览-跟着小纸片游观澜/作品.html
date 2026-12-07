@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>跟着小纸片游观澜｜六格创意导览</title>
+  <style>
+    :root { color-scheme: light; --ink: #28382f; --green: #286153; --coral: #be644a; --paper: #fcf8ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e8eee5; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 38px 42px 30px; background: var(--paper); box-shadow: 0 12px 40px #304b3530; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: end; padding-bottom: 20px; border-bottom: 2px solid #759586; }
+    .eyebrow { margin: 0 0 10px; color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 46px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 66ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .stamp { width: 84px; height: 84px; display: grid; place-items: center; border: 2px solid var(--coral); border-radius: 50%; color: var(--coral); text-align: center; font: 700 16px/1.3 "Songti SC", serif; transform: rotate(9deg); }
+    .route { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 20px; color: var(--green); font-size: 13px; font-weight: 700; }
+    .route span { padding: 4px 10px; border: 1px solid #acc6b6; border-radius: 20px; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 1869 / 1263; background-image: url("观澜六格.png"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #d6dfd2; border-radius: 4px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--paper); color: var(--green); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: var(--green); font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid #aec2b3; font-size: 12px; line-height: 1.75; color: #53675b; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: var(--green); color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .stamp { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .stamp { display: grid; width: 62px; height: 62px; font-size: 12px; } .route { margin: 8px 0 12px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 观澜 / 六格创意导览</p>
+      <h1>跟着小纸片游观澜</h1>
+      <p class="intro">把一张纸折成小鸟，带上画本，去发现观澜的老街与古村。旅行不只是打卡：留心一扇窗、一张画，也能找到属于自己的龙华故事。</p>
+    </div>
+    <div class="stamp" aria-hidden="true">边走<br>边画</div>
+  </header>
+  <div class="route"><span>出发：打开画本</span><span>发现：老街的细节</span><span>想象：古村遇见艺术</span><span>创作：画下自己的龙华</span></div>
+  <section class="panels" aria-label="六格创意导览">
+    <article class="panel"><div class="scene s1" role="img" aria-label="折纸鸟看着画本上想象的老街和村落" data-number="01"></div><h2>一、打开画本</h2><p>小纸片好奇地问：老街和古村，会讲出什么故事？</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="折纸鸟走进想象中的岭南老街" data-number="02"></div><h2>二、遇见老街</h2><p>来到观澜古墟的故事里，想象街巷曾经的热闹。</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="折纸鸟观察老窗与墙面纹理" data-number="03"></div><h2>三、放慢脚步</h2><p>一扇窗、一面墙：你最想把哪个细节记进画本？</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="折纸鸟遥望古村和水塘" data-number="04"></div><h2>四、古村新相遇</h2><p>观澜版画村的前身是客家古村，后来与版画艺术相遇。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="折纸鸟在想象中的艺术空间欣赏版画" data-number="05"></div><h2>五、看一张画</h2><p>在想象中的艺术空间里，一张张版画留下不同的观察。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="折纸鸟将老街和古村画进自己的画本" data-number="06"></div><h2>六、轮到你啦</h2><p>把你眼中的龙华画下来，再讲给下一个朋友听。</p></article>
+  </section>
+  <footer>
+    <p><strong>创意说明：</strong>画面、人物和游览顺序均为艺术想象，画本上的路线不是实测路线；开放情况与交通请另行核实。</p>
+    <p><strong>制作说明：</strong>本展示稿由 AI 助手生成画面并排版。正式参赛请先确认学校规则，由学生按要求独立创作并如实记录。</p>
+    <p>题材资料见同目录「资料来源.md」；作者：____________　年级：____________</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>爸爸制造的手机｜龙华智能制造的想象故事</title>
+  <style>
+    :root { color-scheme: light; --ink: #263e43; --teal: #286460; --amber: #a86232; --paper: #fffaf1; --muted: #617273; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #dce9e5; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 1120px; margin: 24px auto; padding: 38px 40px 30px; background: var(--paper); box-shadow: 0 16px 48px #243d3a29; }
+    header { display: flex; justify-content: space-between; align-items: end; gap: 24px; padding-bottom: 18px; border-bottom: 2px solid #a7c8bd; }
+    .eyebrow { margin: 0 0 10px; color: var(--teal); font-size: 12px; letter-spacing: .14em; font-weight: 700; }
+    h1 { margin: 0; font: 700 clamp(29px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; }
+    .intro { max-width: 65ch; margin: 12px 0 0; line-height: 1.75; font-size: 15px; }
+    .mark { flex: 0 0 82px; width: 82px; height: 82px; display: grid; place-items: center; border: 2px solid #dca774; border-radius: 50%; color: var(--amber); text-align: center; font: 700 16px/1.4 "Songti SC", serif; }
+    .question { margin: 17px 0; color: var(--amber); font-size: 15px; line-height: 1.7; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; }
+    figure { margin: 0; min-width: 0; break-inside: avoid; }
+    .frame { position: relative; overflow: hidden; aspect-ratio: 1.48; border: 1px solid #cadbd3; border-radius: 4px; background: #e9f1ed; }
+    .frame img { position: absolute; width: 204%; height: 324%; max-width: none; }
+    .frame img.right { left: -103%; } .frame img:not(.right) { left: -1.1%; }
+    .frame img.middle { top: -104%; } .frame img.bottom { height: 285.5%; top: -183.6%; } .frame img:not(.middle):not(.bottom) { top: -1.5%; }
+    figcaption { display: flex; gap: 8px; margin-top: 8px; font-size: 13px; line-height: 1.65; }
+    .number { flex: 0 0 25px; height: 25px; display: grid; place-items: center; border-radius: 50%; background: #dceee6; color: var(--teal); font-weight: 800; font-size: 11px; }
+    figcaption b { display: block; color: var(--teal); font-size: 14px; }
+    footer { margin-top: 22px; padding-top: 12px; border-top: 1px solid #c7d8ce; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 4px 0; }
+    button { margin-top: 8px; padding: 8px 14px; border: 0; border-radius: 4px; background: var(--teal); color: white; font: inherit; cursor: pointer; }
+    button:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+    @media (max-width: 780px) { main { margin: 0; padding: 26px 20px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; print-color-adjust: exact; -webkit-print-color-adjust: exact; } main { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 8px; } h1 { font-size: 29px; } .intro, .question { font-size: 11px; } .mark { display: grid; flex-basis: 60px; width: 60px; height: 60px; font-size: 12px; } .question { margin: 8px 0; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; } figcaption { margin-top: 4px; gap: 5px; font-size: 10px; } figcaption b { font-size: 11px; } .number { flex-basis: 18px; height: 18px; font-size: 9px; } footer { margin-top: 9px; padding-top: 5px; font-size: 9px; } button { display: none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header><div><p class="eyebrow">龙华 · 智能制造 / 一部手机背后的想象故事</p><h1>爸爸制造的手机</h1><p class="intro">女儿以为，制造一部手机就像一个人完成一道题。爸爸的回答，让她看见了更多认真工作的人。</p></div><div class="mark" aria-hidden="true">看见<br>每个人</div></header>
+  <p class="question"><strong>想一想：</strong>当一件科技产品亮起来，我们看见了多少人的努力？</p>
+  <section class="panels" aria-label="六格漫画故事">
+    <figure><div class="frame"><img src="六格插画.png" alt="女儿拿着手机，好奇地问爸爸。"></div><figcaption><span class="number">01</span><span><b>一个问题</b>“爸爸，这部手机是你一个人造的吗？”</span></figcaption></figure>
+    <figure><div class="frame"><img class="right" src="六格插画.png" alt="爸爸在家向女儿解释自己的工作。"></div><figcaption><span class="number">02</span><span><b>意外的回答</b>“我负责质量检查。”她有些疑惑：“只是检查吗？”</span></figcaption></figure>
+    <figure><div class="frame"><img class="middle" src="六格插画.png" alt="想象中的设计人员观察手机样机并讨论。"></div><figcaption><span class="number">03</span><span><b>从想法开始</b>爸爸说：“设计人员让想法慢慢变成样子。”</span></figcaption></figure>
+    <figure><div class="frame"><img class="right middle" src="六格插画.png" alt="想象中的生产场景，工作人员与自动化设备协作。"></div><figcaption><span class="number">04</span><span><b>一起完成</b>“生产中，有人操作设备，也有人与自动化设备协作。”</span></figcaption></figure>
+    <figure><div class="frame"><img class="bottom" src="六格插画.png" alt="爸爸和同事在想象中的工作场景里仔细检查手机。"></div><figcaption><span class="number">05</span><span><b>认真检查</b>“检查也是一份责任，能帮助我们发现问题。”</span></figcaption></figure>
+    <figure><div class="frame"><img class="right bottom" src="六格插画.png" alt="女儿在画本上画出手机和不同的人，爸爸微笑看着。"></div><figcaption><span class="number">06</span><span><b>看见每个人</b>女儿画下许多人：“原来，一部手机有这么多人的心意！”</span></figcaption></figure>
+  </section>
+  <footer><p><strong>背景：</strong>龙华有智能手机等智能终端制造产业；资料见同目录说明。</p><p><strong>故事边界：</strong>人物、岗位、车间、设备、对话与手机均为虚构，不指代真实品牌、工厂或完整工艺。</p><p><strong>制作说明：</strong>AI 助手生成插画并排版。正式参赛请先确认学校规则，由学生独立创作并如实记录。</p><button type="button" onclick="window.print()">打印或保存为 PDF</button></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一本还没写完的书｜白石龙的灯光</title>
+  <style>
+    :root { color-scheme: light; --ink: #273541; --muted: #596873; --gold: #9b642b; --paper: #f9f5eb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #dfe5e5; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 38px 42px 30px; background: var(--paper); box-shadow: 0 12px 40px #27354126; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; padding-bottom: 18px; border-bottom: 2px solid #9b8e78; }
+    .eyebrow { margin: 0 0 10px; color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 70ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .mark { display: grid; place-items: center; width: 86px; height: 86px; border: 1px solid #ba9665; border-radius: 50%; color: var(--gold); font: 700 16px/1.4 "Songti SC", serif; text-align: center; }
+    .question { margin: 17px 0 20px; color: var(--gold); font: 700 17px/1.6 "Songti SC", "STSong", serif; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 3597 / 2624; background-image: url("六格插画.png"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #d9d0bd; border-radius: 3px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--gold); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: #384c5c; font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 22px; padding-top: 14px; border-top: 1px solid #cabba2; color: var(--muted); font-size: 12px; line-height: 1.75; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: #384c5c; color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .mark { display: grid; width: 62px; height: 62px; font-size: 12px; } .question { margin: 9px 0 12px; font-size: 14px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 白石龙 / 历史记忆与当下</p>
+      <h1>一本还没写完的书</h1>
+      <p class="intro">在想象中的展厅里，少年看见一本没有字的书。他以为故事讲的是一本书，后来才懂得：被守护的，是还可以继续生活和创造的人。</p>
+    </div>
+    <div class="mark" aria-hidden="true">留一盏<br>灯</div>
+  </header>
+  <p class="question">如果一本书还没有写完，什么值得被守护？</p>
+  <section class="panels" aria-label="六格历史主题故事">
+    <article class="panel"><div class="scene s1" role="img" aria-label="少年在想象中的展厅发现一本空白的书" data-number="01"></div><h2>一、没有字的书</h2><p>少年走进想象中的展厅，看见一本空白的书和一盏灯。</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="少年望着空白书页，灯光映在纸上" data-number="02"></div><h2>二、一个疑问</h2><p>“没有写完的书，为什么也值得被守护？”</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="想象中战时人们携带行李在路上行走" data-number="03"></div><h2>三、被打断的日子</h2><p>1941 年香港沦陷，文化人士与爱国民主人士面临危险。</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="想象中的人们在老村互相照应，传递灯光" data-number="04"></div><h2>四、有人接过灯</h2><p>白石龙曾是文化名人大营救的重要中转站。画面是想象。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="少年在当代看见人们阅读与绘画" data-number="05"></div><h2>五、原来是人</h2><p>少年想：守护一个人，也是在守护他继续生活与创造的可能。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="少年在画本上画下一盏灯" data-number="06"></div><h2>六、留一页给未来</h2><p>他画下一盏灯，也决定认真听听身边不同的故事。</p></article>
+  </section>
+  <footer>
+    <p><strong>事实依据：</strong>龙华政府在线介绍了白石龙在文化名人大营救中的作用，详见同目录的资料说明。</p>
+    <p><strong>创意边界：</strong>书、灯、人物、展厅、行动细节和对话均为虚构；插画不是历史照片或展品记录。</p>
+    <p><strong>制作说明：</strong>AI 助手生成画面并排版。本稿仅供启发，参赛前请核对学校要求，由学生独立创作并如实保存过程。</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>

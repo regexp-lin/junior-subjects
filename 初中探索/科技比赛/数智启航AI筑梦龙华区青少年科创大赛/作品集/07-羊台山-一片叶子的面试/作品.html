@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>阳台山：一片叶子的面试</title>
+  <style>
+    :root { color-scheme: light; --ink: #26372e; --green: #34634d; --orange: #b15b38; --paper: #fffaf0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e5ede0; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    main { max-width: 1120px; margin: 24px auto; padding: 36px 40px 30px; background: var(--paper); box-shadow: 0 12px 40px #304b3530; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #9bb89e; }
+    .eyebrow { margin: 0 0 8px; color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .16em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.25 "Songti SC", "STSong", serif; }
+    .intro { max-width: 65ch; margin: 10px 0 0; font-size: 15px; line-height: 1.75; }
+    .stamp { width: 82px; height: 82px; display: grid; place-items: center; border: 2px solid var(--orange); border-radius: 50%; color: var(--orange); text-align: center; font: 700 16px/1.25 "Songti SC", serif; transform: rotate(9deg); }
+    .lead { margin: 15px 0 18px; color: var(--green); font-size: 13px; font-weight: 700; letter-spacing: .03em; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    article { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 596 / 426; background-image: url("六格插画.png"); background-size: 200% auto; background-repeat: no-repeat; border: 1px solid #d6dfd2; border-radius: 4px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--paper); color: var(--green); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% .8%; } .s2 { background-position: 100% .8%; }
+    .s3 { background-position: 0% 49.3%; } .s4 { background-position: 100% 49.3%; }
+    .s5 { background-position: 0% 98.15%; } .s6 { background-position: 100% 98.15%; }
+    h2 { margin: 9px 0 4px; color: var(--green); font-size: 15px; }
+    article p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 12px; border-top: 1px solid #aec2b3; font-size: 12px; line-height: 1.75; color: #53675b; }
+    footer p { margin: 3px 0; }
+    button { margin-top: 12px; padding: 8px 16px; border: 0; border-radius: 4px; background: var(--green); color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+    @media (max-width: 780px) { main { margin: 0; padding: 26px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .stamp { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } main { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 29px; } .intro { font-size: 12px; } .stamp { display: grid; width: 62px; height: 62px; font-size: 12px; } .lead { margin: 8px 0 12px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } article p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } button { display: none; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="eyebrow">龙华 · 阳台山（旧称羊台山） / 六格想象故事</p><h1>一片叶子的面试</h1><p class="intro">阳台山脚下，举行了一场“城市小帮手”的面试。一个小小的应聘者来了，结局却让面试官也认真思考起来。</p></div>
+    <div class="stamp" aria-hidden="true">角色<br>互换</div>
+  </header>
+  <p class="lead">一个轻松的故事，留给我们一个问题：谁在照顾谁？</p>
+  <section class="panels" aria-label="一片叶子的六格面试故事">
+    <article><div class="scene s1" role="img" aria-label="小叶子走向想象中的山林面试桌，远处是城市" data-number="01"></div><h2>一、招聘开始</h2><p>“城市小帮手招聘啦！”阳台山的小叶子第一个报名。</p></article>
+    <article><div class="scene s2" role="img" aria-label="孩子坐在桌前向小叶子提问" data-number="02"></div><h2>二、面试问题</h2><p>孩子问：“你会盖楼，还是会写代码？”</p></article>
+    <article><div class="scene s3" role="img" aria-label="小叶子费力推动一块大石头" data-number="03"></div><h2>三、紧张的叶子</h2><p>小叶子试着推石头，纹丝不动：“我是不是没用了？”</p></article>
+    <article><div class="scene s4" role="img" aria-label="下雨时，小叶子用另一片叶子为小蚂蚁挡雨" data-number="04"></div><h2>四、下雨了</h2><p>一场雨落下，它举起一片叶子，给小蚂蚁挡雨。</p></article>
+    <article><div class="scene s5" role="img" aria-label="孩子蹲下，看着小叶子和小蚂蚁" data-number="05"></div><h2>五、重新认识</h2><p>孩子愣住：“原来小小的帮助，也有它的价值。”</p></article>
+    <article><div class="scene s6" role="img" aria-label="小叶子向孩子提问，孩子捡起路边的瓶子" data-number="06"></div><h2>六、换你面试</h2><p>小叶子问：“那你能为山做什么？”孩子捡起路边的瓶子。</p></article>
+  </section>
+  <footer>
+    <p><strong>想一想：</strong>除了跑得快、力量大，还有哪些不那么显眼的价值？人与自然能怎样互相照顾？</p>
+    <p><strong>创意说明：</strong>阳台山与龙华有真实地理联系；故事、人物、动植物、山景与情节均为艺术想象，不是物种或现场记录。</p>
+    <p><strong>制作说明：</strong>本展示稿由 AI 助手生成画面并排版；参赛请先确认学校规则，由学生独立创作并如实记录。</p>
+    <button type="button" onclick="window.print()">打印或保存为 PDF</button>
+  </footer>
+</main>
+</body>
+</html>

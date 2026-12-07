@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>河流给城市的一封信｜观澜河六格故事</title>
+  <style>
+    :root { color-scheme: light; --ink: #183c42; --water: #2b706c; --paper: #fbf8ed; --gold: #d3a45a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #dbe8df; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 36px 42px 28px; background: var(--paper); box-shadow: 0 12px 40px #214b3830; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #89ae9b; }
+    .eyebrow { margin: 0 0 9px; color: var(--water); font-size: 12px; font-weight: 700; letter-spacing: .15em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 66ch; margin: 11px 0 0; font-size: 15px; line-height: 1.75; }
+    .seal { display: grid; place-items: center; width: 76px; height: 76px; border: 2px solid var(--water); border-radius: 50%; color: var(--water); font: 700 14px/1.3 "Songti SC", serif; text-align: center; transform: rotate(-8deg); }
+    .question { margin: 16px 0 20px; padding: 10px 15px; border-left: 4px solid var(--gold); background: #e9f1e8; font-size: 14px; line-height: 1.6; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 3597 / 2624; border: 1px solid #d0dbcb; border-radius: 3px; background-image: url("六格插画.png"); background-size: 204% 306%; background-repeat: no-repeat; }
+    .scene::before { content: attr(data-number); position: absolute; top: 8px; left: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--water); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 8px 0 4px; color: var(--water); font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 13px; border-top: 1px solid #adc9b7; font-size: 12px; line-height: 1.7; color: #526b63; }
+    footer p { margin: 3px 0; }
+    button { margin-top: 12px; padding: 8px 16px; border: 0; border-radius: 4px; background: var(--water); color: #fff; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .seal { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 8px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .seal { display: grid; width: 60px; height: 60px; font-size: 11px; } .question { margin: 8px 0 11px; padding: 6px 10px; font-size: 11px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } button { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header><div><p class="eyebrow">龙华 · 观澜河 / 六格故事</p><h1>河流给城市的一封信</h1><p class="intro">女孩想给观澜河写一封信。没想到，一滴想象中的水先递来一个问题。</p></div><div class="seal" aria-hidden="true">给河流<br>也给自己</div></header>
+  <p class="question">故事里的反转：当我们问「能为河流做什么」，河流也让我们重新看看自己的生活。</p>
+  <section class="panels" aria-label="河流给城市的一封信六格故事">
+    <article class="panel"><div class="scene s1" data-number="01" role="img" aria-label="女孩坐在想象中的河边，手中拿着一张空白纸"></div><h2>一、写给河流</h2><p>女孩想给观澜河写一封信：我能为你做些什么？</p></article>
+    <article class="panel"><div class="scene s2" data-number="02" role="img" aria-label="水滴精灵出现在女孩空白纸的上方"></div><h2>二、意外的回信</h2><p>一滴想象中的水冒出来：“我也有问题想问你。”</p></article>
+    <article class="panel"><div class="scene s3" data-number="03" role="img" aria-label="女孩想象河流与城市生活相连"></div><h2>三、换个角度</h2><p>“城市里的每一天，和我有什么关系呢？”</p></article>
+    <article class="panel"><div class="scene s4" data-number="04" role="img" aria-label="女孩在岸边步道捡起一件废弃物"></div><h2>四、一件小事</h2><p>她在步道上捡起一件废弃物，想从自己能做到的事开始。</p></article>
+    <article class="panel"><div class="scene s5" data-number="05" role="img" aria-label="女孩与同学在河边长椅上商量"></div><h2>五、一起想办法</h2><p>她和朋友商量：少用一次性用品，还能做些什么？</p></article>
+    <article class="panel"><div class="scene s6" data-number="06" role="img" aria-label="女孩拿着一张信纸，水面映出她和城市"></div><h2>六、给自己的问题</h2><p>原来这封信也是写给我们的：今天，你会怎样回信？</p></article>
+  </section>
+  <footer><p><strong>创意边界：</strong>人物、水滴、对话和河岸景象均为艺术想象，不代表实景或当前水质；河流保护需要长期、多方共同努力。</p><p><strong>制作说明：</strong>本示范由 AI 助手生成画面并排版。正式参赛请按学校规则由学生独立创作并如实记录。</p><p>资料见同目录「资料来源.md」　作者：____________　年级：____________</p><button type="button" onclick="window.print()">打印或保存为 PDF</button></footer>
+</main>
+</body>
+</html>

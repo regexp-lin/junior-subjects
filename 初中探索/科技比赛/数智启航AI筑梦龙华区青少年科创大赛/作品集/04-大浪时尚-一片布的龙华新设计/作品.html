@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一片布的龙华新设计｜六格创意示范</title>
+<style>
+:root{color-scheme:light;--ink:#233c3a;--teal:#376e69;--coral:#c86d55;--paper:#faf6eb;--muted:#536962}
+*{box-sizing:border-box}
+body{margin:0;background:#dddcd0;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei",sans-serif}
+.sheet{max-width:1060px;margin:auto;padding:38px 48px 30px;background:var(--paper);box-shadow:0 12px 45px #2c3a2d22}
+.top{border-bottom:2px solid var(--teal);padding-bottom:19px;margin-bottom:22px}
+.kicker{margin:0 0 11px;color:var(--teal);font-weight:700;font-size:12px;letter-spacing:.16em}
+h1{margin:0 0 9px;font-family:"Songti SC","STSong",serif;font-size:38px;line-height:1.2;letter-spacing:.04em}
+.intro{max-width:72ch;margin:0;font-size:15px;line-height:1.7;color:var(--muted)}
+.meta{display:flex;flex-wrap:wrap;gap:7px 18px;margin-top:12px;font-size:12px;font-weight:600;color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 18px}
+.panel{margin:0;break-inside:avoid;page-break-inside:avoid}
+.panel-image{position:relative;overflow:hidden;aspect-ratio:599.5 / 437.333;background:#e6e5d7;border:1px solid #54756c}
+.panel-image img{display:block;position:absolute;max-width:none;width:200%;height:300%;left:0;top:0}
+.panel-image.c2 img{left:-100%}.panel-image.r2 img{top:-100%}.panel-image.r3 img{top:-200%}
+.caption{display:flex;gap:12px;padding:9px 2px 0;line-height:1.5}
+.number{flex:none;color:var(--coral);font-size:15px;font-weight:800}
+.caption strong{display:block;font-size:15px}.caption p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #9cb0a4;margin-top:22px;padding-top:12px;font-size:12px;line-height:1.6;color:var(--muted)}
+.foot p{margin:0}.foot b{color:var(--teal)}
+@media(max-width:650px){.sheet{padding:24px 18px}.grid{grid-template-columns:1fr;gap:21px}h1{font-size:29px}.foot{display:block}.foot p+p{margin-top:7px}}
+@page{size:A4 portrait;margin:9mm}
+@media print{body{background:white}.sheet{max-width:none;padding:0;box-shadow:none}.top{margin-bottom:3mm;padding-bottom:3mm}.kicker{font-size:8pt;margin-bottom:2mm}h1{font-size:22pt;margin-bottom:1mm}.intro{font-size:9pt;line-height:1.4}.meta{font-size:7.5pt;margin-top:2mm}.grid{max-width:166mm;margin:auto;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5mm 3mm}.caption{padding:1mm 1px 0;gap:2mm;line-height:1.25}.number,.caption strong{font-size:9pt}.caption p{font-size:8pt;margin:1mm 0 0}.foot{margin-top:3mm;padding-top:2mm;font-size:7pt}.panel-image{border-width:.5pt}}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header class="top">
+    <p class="kicker">龙华 × 时尚 × 少年创意　 /　 六格故事示范</p>
+    <h1>一片布的龙华新设计</h1>
+    <p class="intro">如果把龙华老屋的线条穿在身上，会是什么样子？一位虚构的小设计师，把观察变成图案，让一件新衣讲述她眼中的龙华。</p>
+    <div class="meta"><span>题材：龙华文化 × 大浪时尚</span><span>形式：AI 插画故事（练习示范）</span><span>人物、场景与服装均为想象</span></div>
+  </header>
+  <section class="grid" aria-label="六格漫画，按从左到右、从上到下阅读">
+    <figure class="panel"><div class="panel-image"><img src="六格插画.png" alt="短发女孩抬头观察老屋的弧形屋顶"></div><figcaption class="caption"><span class="number">01</span><div><strong>发现一条线</strong><p>老屋的弧线，能变成什么图案？</p></div></figcaption></figure>
+    <figure class="panel"><div class="panel-image c2"><img src="六格插画.png" alt="女孩在画本上画连续的弧线"></div><figcaption class="caption"><span class="number">02</span><div><strong>把灵感画下来</strong><p>她把屋顶轮廓简化，重复成起伏的弧线。</p></div></figcaption></figure>
+    <figure class="panel"><div class="panel-image r2"><img src="六格插画.png" alt="双手裁剪印有青绿色弧线的米色布料"></div><figcaption class="caption"><span class="number">03</span><div><strong>图案走上布面</strong><p>米白做底，青绿做线，像安静的城市风景。</p></div></figcaption></figure>
+    <figure class="panel"><div class="panel-image r2 c2"><img src="六格插画.png" alt="女孩把布料披在人体模特上构思外套"></div><figcaption class="caption"><span class="number">04</span><div><strong>试一试新形状</strong><p>宽松的外套，让传统线条有了新的样子。</p></div></figcaption></figure>
+    <figure class="panel"><div class="panel-image r3"><img src="六格插画.png" alt="女孩在缝纫机旁处理布料"></div><figcaption class="caption"><span class="number">05</span><div><strong>把想法连起来</strong><p>一针一线连接布片，也连接过去与现在。</p></div></figcaption></figure>
+    <figure class="panel"><div class="panel-image r3 c2"><img src="六格插画.png" alt="女孩向观众展示人体模特上的弧线外套"></div><figcaption class="caption"><span class="number">06</span><div><strong>穿出自己的龙华</strong><p>一片布、一条线，也可以是一份新设计。</p></div></figcaption></figure>
+  </section>
+  <footer class="foot"><p><b>创意示范</b>　图片由 AI 生成，人物与制作过程为虚构；不代表真实地点或实物。</p><p>设计灵感：龙华古村建筑 × 大浪时尚　｜　作者：待学生创作时填写</p></footer>
+</main>
+</body>
+</html>
