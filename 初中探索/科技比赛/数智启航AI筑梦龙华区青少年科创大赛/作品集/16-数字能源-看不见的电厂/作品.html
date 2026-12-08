@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>看不见的电厂｜龙华虚拟电厂的六格想象</title>
+  <style>
+    :root { color-scheme: light; --ink: #173b3d; --muted: #5b6f70; --accent: #c46c2d; --blue: #1e6470; --paper: #fbf6e9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #dbe5e3; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 36px 42px 28px; background: var(--paper); box-shadow: 0 12px 40px #173b3d26; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #d9b983; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 70ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .mark { display: grid; place-items: center; width: 92px; height: 92px; border: 1px solid #d39a62; border-radius: 50%; color: var(--accent); font: 700 15px/1.45 "Songti SC", serif; text-align: center; }
+    .question { margin: 17px 0 20px; color: #276b70; font: 700 17px/1.6 "Songti SC", "STSong", serif; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 1 / 1; background-image: url("六格插画.png"), url("六格分镜.svg"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #d5d2c4; border-radius: 3px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--accent); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: var(--blue); font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 12px; border-top: 1px solid #d9b983; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: var(--blue); color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .mark { display: grid; width: 62px; height: 62px; font-size: 12px; } .question { margin: 9px 0 12px; font-size: 14px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 数字能源 / 一张会协调的网</p>
+      <h1>看不见的电厂</h1>
+      <p class="intro">光伏、储能、充电桩和楼宇分散在城区里。晚高峰时，它们可以像一支队伍一样被组织起来。</p>
+    </div>
+    <div class="mark" aria-hidden="true">聚沙<br>成塔</div>
+  </header>
+  <p class="question">有电，为什么还要“等一会儿”？</p>
+  <section class="panels" aria-label="龙华虚拟电厂与光储超充的六格故事">
+    <article class="panel"><div class="scene s1" role="img" aria-label="傍晚的光储超充站前，女孩和爸爸等待充电" data-number="01"></div><h2>一、晚高峰排起小队</h2><p>女孩和爸爸来到光储超充站。球赛快开始了，前面的车却一辆接一辆。</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="充电站大屏显示暂停提示，爸爸在手机上按下同意参与按钮，女孩疑惑地望向充电桩" data-number="02"></div><h2>二、它先问了一句</h2><p>屏幕提示可以晚点再充。爸爸在手机上点了“同意参与”，这次充电才被排到后面。</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="工程师向女孩展示光伏、储能、电动汽车和楼宇相连的能源网络" data-number="03"></div><h2>三、电站在哪里</h2><p>工程师指向一张没有烟囱的地图：屋顶、汽车、电池和楼宇，都连着同一个平台。</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="夜间储能支援公共照明，部分非紧急充电暂停" data-number="04"></div><h2>四、能挪的先挪</h2><p>用电高峰到了。非紧急充电往后排，储能先支援；球场和街道的灯保持明亮。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="高峰过后充电恢复，女孩拿着球拍露出笑容" data-number="05"></div><h2>五、轮到电回来</h2><p>高峰过去，充电重新开始。女孩拿起球拍，和爸爸赶上了晚间的比赛。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="女孩用纸盒、光伏板、电池和汽车模型向同学讲解虚拟电厂" data-number="06"></div><h2>六、做一张自己的网</h2><p>她用纸盒做模型，向同学解释：不一定要少用，有时只是把时间用对。</p></article>
+  </section>
+  <footer>
+    <p><strong>龙华背景：</strong>龙华正在构建“车-桩-网-虚拟电厂”一体化应用场景，截至 2026 年 6 月，已建成超充示范站 130 座、车网互动示范站 29 座、新能源汽车充电桩约 6.4 万个、20 万千瓦光伏装机；“绿色虚拟电厂运营联盟试点项目”入选国家能源局新型电力系统建设能力提升试点。详见同目录资料说明。</p>
+    <p><strong>创意边界：</strong>人物、球赛、具体车辆与这一次推迟充电均为虚构；虚拟电厂不是凭空造电，参与调节以用户知情同意为前提。</p>
+    <p><strong>画面说明：</strong>当前显示的是分镜稿（六格分镜.svg）。把 AI 生成的六格插画（2 列 × 3 行、方格，与分镜稿同样的构图）命名为“六格插画.png”放进本目录后，网页会自动优先显示它。</p>
+    <p><strong>制作说明：</strong>AI 助手创作示范；正式参赛请核对学校规则，由学生独立创作并如实保存过程。</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>

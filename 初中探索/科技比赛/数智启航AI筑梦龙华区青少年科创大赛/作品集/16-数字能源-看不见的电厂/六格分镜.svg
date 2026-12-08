@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 3600" width="2400" height="3600" role="img" aria-label="《看不见的电厂》六格分镜稿">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f0ad54"/></marker>
+    <symbol id="girl" viewBox="0 0 170 310">
+      <rect x="42" y="125" width="86" height="96" rx="28" fill="#d68a3b"/>
+      <path d="M48 132q-26 28 6 48l-18 64" fill="none" stroke="#245f68" stroke-width="22" stroke-linecap="round"/>
+      <rect x="52" y="204" width="24" height="88" rx="10" fill="#253b48"/><rect x="94" y="204" width="24" height="88" rx="10" fill="#253b48"/>
+      <path d="M49 288h38M92 288h38" stroke="#142d37" stroke-width="14" stroke-linecap="round"/>
+      <rect x="70" y="105" width="22" height="24" fill="#efc29d"/>
+      <ellipse cx="81" cy="72" rx="38" ry="42" fill="#efc29d"/>
+      <path d="M43 74q-4-48 42-50 34 3 38 38-16-16-34-14-20 2-46 26z" fill="#2c2f39"/>
+      <path d="M110 49q28 18 18 58" fill="none" stroke="#2c2f39" stroke-width="18" stroke-linecap="round"/>
+      <circle cx="67" cy="75" r="3.8" fill="#20313d"/><circle cx="95" cy="75" r="3.8" fill="#20313d"/>
+      <path d="M72 91q9 7 18 0" fill="none" stroke="#8d5c49" stroke-width="3.2" stroke-linecap="round"/>
+      <rect x="112" y="132" width="42" height="68" rx="16" fill="#1e6670"/>
+      <path d="M122 132q12-32 27-48" fill="none" stroke="#1e6670" stroke-width="13" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="dad" viewBox="0 0 170 330">
+      <rect x="38" y="122" width="96" height="111" rx="25" fill="#2e5951"/>
+      <rect x="48" y="218" width="28" height="92" rx="10" fill="#263b43"/><rect x="98" y="218" width="28" height="92" rx="10" fill="#263b43"/>
+      <path d="M44 306h40M96 306h40" stroke="#172c34" stroke-width="15" stroke-linecap="round"/>
+      <rect x="70" y="100" width="25" height="26" fill="#dba981"/>
+      <circle cx="82" cy="68" r="38" fill="#dba981"/>
+      <path d="M45 68q2-42 40-41 38 2 38 36-24-16-50-8z" fill="#272d37"/>
+      <circle cx="69" cy="70" r="3.8" fill="#20313d"/><circle cx="96" cy="70" r="3.8" fill="#20313d"/>
+      <path d="M73 86q9 5 17 0" fill="none" stroke="#8b5a45" stroke-width="3" stroke-linecap="round"/>
+      <path d="M42 143q-31 30-13 80" fill="none" stroke="#2e5951" stroke-width="20" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="engineer" viewBox="0 0 170 330">
+      <rect x="35" y="124" width="101" height="112" rx="20" fill="#244d63"/>
+      <path d="M50 238h70v75H50z" fill="#263c50"/>
+      <path d="M54 311h28M91 311h28" stroke="#172a39" stroke-width="14" stroke-linecap="round"/>
+      <rect x="70" y="100" width="24" height="26" fill="#efc29d"/>
+      <circle cx="82" cy="69" r="37" fill="#efc29d"/>
+      <path d="M45 67q5-41 40-40 32 2 38 35-24-11-47-7z" fill="#302f38"/>
+      <path d="M47 47q35-26 73 0" fill="none" stroke="#f0ad54" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="69" cy="71" r="3.8" fill="#20313d"/><circle cx="96" cy="71" r="3.8" fill="#20313d"/>
+      <path d="M75 86q8 4 15 0" fill="none" stroke="#8d5c49" stroke-width="3" stroke-linecap="round"/>
+      <path d="M132 144l30 33" stroke="#244d63" stroke-width="20" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="car" viewBox="0 0 330 150">
+      <path d="M26 95q16-42 48-43h149q43 2 70 45l15 23v34H15V98z" fill="#d7e1dc"/>
+      <path d="M77 53h131l45 42H53z" fill="#86aeb0"/>
+      <path d="M165 53v42" stroke="#d7e1dc" stroke-width="7"/>
+      <circle cx="82" cy="126" r="26" fill="#24353e"/><circle cx="257" cy="126" r="26" fill="#24353e"/>
+      <circle cx="82" cy="126" r="9" fill="#c6d3ce"/><circle cx="257" cy="126" r="9" fill="#c6d3ce"/>
+      <rect x="27" y="98" width="34" height="16" rx="7" fill="#f0ad54"/>
+      <rect x="272" y="98" width="35" height="16" rx="7" fill="#c75444"/>
+    </symbol>
+    <symbol id="charger" viewBox="0 0 120 220">
+      <rect x="18" y="20" width="84" height="170" rx="18" fill="#e8ded0"/>
+      <rect x="30" y="35" width="60" height="70" rx="9" fill="#1c4a56"/>
+      <path d="M60 51l-12 26h14l-8 22 25-34H64z" fill="#f0ad54"/>
+      <path d="M43 198v20M77 198v20" stroke="#c0b3a1" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="60" cy="132" r="15" fill="#577a73"/>
+      <path d="M60 123v18" stroke="#e8ded0" stroke-width="5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="battery" viewBox="0 0 190 230">
+      <rect x="18" y="28" width="154" height="180" rx="20" fill="#e8ded0"/>
+      <rect x="42" y="14" width="25" height="20" rx="5" fill="#627971"/><rect x="124" y="14" width="25" height="20" rx="5" fill="#627971"/>
+      <rect x="40" y="55" width="110" height="122" rx="12" fill="#1e6670"/>
+      <path d="M106 68l-28 48h23l-17 43 50-61h-29z" fill="#f0ad54"/>
+      <g stroke="#9bb7af" stroke-width="7"><path d="M53 64v15M67 64v15M81 64v15"/></g>
+    </symbol>
+    <symbol id="panel" viewBox="0 0 320 170">
+      <path d="M37 110L70 20h184l58 90z" fill="#2b6477"/>
+      <path d="M76 37h157M57 73h206M87 20L70 110M139 20l-19 90M195 20l9 90M251 20l35 90" stroke="#8fc3ca" stroke-width="5" opacity=".75"/>
+      <path d="M129 110v45M223 110v45" stroke="#586b6e" stroke-width="10"/>
+    </symbol>
+    <symbol id="pause" viewBox="0 0 80 80"><circle cx="40" cy="40" r="36" fill="#f0ad54"/><rect x="27" y="22" width="9" height="36" rx="3" fill="#173b3d"/><rect x="45" y="22" width="9" height="36" rx="3" fill="#173b3d"/></symbol>
+  </defs>
+
+  <g transform="translate(0,0)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#bdced1"/>
+    <rect x="8" y="8" width="1184" height="565" fill="#35576a"/>
+    <g fill="#688397" opacity=".8"><rect x="70" y="245" width="130" height="330"/><rect x="230" y="320" width="95" height="255"/><rect x="950" y="200" width="150" height="375"/><rect x="1115" y="290" width="70" height="285"/></g>
+    <g fill="#f6d490" opacity=".85"><rect x="95" y="290" width="16" height="22"/><rect x="154" y="370" width="16" height="22"/><rect x="250" y="355" width="16" height="22"/><rect x="986" y="246" width="16" height="22"/><rect x="1045" y="350" width="16" height="22"/></g>
+    <circle cx="965" cy="140" r="47" fill="#f2c985"/>
+    <rect x="8" y="560" width="1184" height="632" fill="#6c8078"/>
+    <path d="M8 760h1184v270H8z" fill="#4f605e"/>
+    <path d="M8 805h1184M8 864h1184M8 923h1184" stroke="#c7c1aa" stroke-width="6" opacity=".5"/>
+    <path d="M120 585h900v60H120z" fill="#d6c5a9"/><path d="M165 585v-70M560 585v-70M975 585v-70" stroke="#5c716d" stroke-width="13"/>
+    <use href="#panel" x="300" y="450" width="540" height="225"/>
+    <use href="#battery" x="110" y="670" width="175" height="210"/>
+    <use href="#charger" x="330" y="720" width="110" height="210"/>
+    <use href="#charger" x="510" y="720" width="110" height="210"/>
+    <use href="#charger" x="690" y="720" width="110" height="210"/>
+    <use href="#car" x="760" y="755" width="315" height="145"/>
+    <use href="#car" x="375" y="885" width="270" height="125"/>
+    <use href="#dad" x="900" y="750" width="150" height="295"/>
+    <use href="#girl" x="1050" y="810" width="145" height="265"/>
+    <path d="M1120 850q65 15 30 90" fill="none" stroke="#efc29d" stroke-width="17" stroke-linecap="round"/>
+    <rect x="1128" y="840" width="35" height="44" rx="11" fill="#efc29d"/>
+  </g>
+
+  <g transform="translate(1200,0)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#263f50"/>
+    <g fill="#49677a"><rect x="30" y="260" width="170" height="410"/><rect x="215" y="360" width="120" height="310"/><rect x="350" y="205" width="140" height="465"/><rect x="940" y="250" width="130" height="420"/><rect x="1085" y="340" width="90" height="330"/></g>
+    <g fill="#f1cc84" opacity=".8"><rect x="66" y="315" width="17" height="22"/><rect x="125" y="410" width="17" height="22"/><rect x="382" y="280" width="17" height="22"/><rect x="972" y="320" width="17" height="22"/><rect x="1110" y="420" width="17" height="22"/></g>
+    <rect x="8" y="675" width="1184" height="517" fill="#566a66"/>
+    <path d="M8 845h1184" stroke="#c9c0a8" stroke-width="7" opacity=".55"/>
+    <rect x="78" y="200" width="390" height="660" rx="50" fill="#f3ead8" stroke="#0d2734" stroke-width="13"/>
+    <rect x="115" y="245" width="316" height="535" rx="30" fill="#1a3d4c"/>
+    <circle cx="273" cy="440" r="105" fill="#f0ad54"/>
+    <rect x="232" y="385" width="25" height="112" rx="10" fill="#173b3d"/><rect x="289" y="385" width="25" height="112" rx="10" fill="#173b3d"/>
+    <circle cx="273" cy="600" r="46" fill="none" stroke="#8ec3c4" stroke-width="9"/>
+    <path d="M273 572v30l21 14" fill="none" stroke="#8ec3c4" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="273" cy="805" r="11" fill="#8ec3c4"/>
+    <use href="#charger" x="675" y="585" width="170" height="330"/>
+    <circle cx="760" cy="690" r="58" fill="#f0ad54"/><rect x="742" y="665" width="12" height="50" rx="4" fill="#173b3d"/><rect x="766" y="665" width="12" height="50" rx="4" fill="#173b3d"/>
+    <use href="#dad" x="430" y="650" width="190" height="370"/>
+    <g transform="rotate(-8 452 928)">
+      <rect x="410" y="850" width="84" height="156" rx="16" fill="#f3ead8" stroke="#0d2734" stroke-width="7"/>
+      <rect x="424" y="868" width="56" height="100" rx="10" fill="#1a3d4c"/>
+      <path d="M438 898l10 10 20-24" fill="none" stroke="#67ad79" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="438" y="922" width="28" height="28" rx="8" fill="#f0ad54"/>
+    </g>
+    <ellipse cx="474" cy="936" rx="15" ry="17" fill="#efc29d"/>
+    <use href="#girl" x="860" y="675" width="190" height="345"/>
+    <path d="M895 740q-75-55-157-28" fill="none" stroke="#efc29d" stroke-width="17" stroke-linecap="round"/>
+    <path d="M1000 900q80 18 80 130" fill="none" stroke="#d68a3b" stroke-width="22" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(0,1200)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#dfe6df"/>
+    <rect x="8" y="8" width="1184" height="865" fill="#cbdad9"/>
+    <rect x="55" y="55" width="1090" height="720" rx="12" fill="#1d4351"/>
+    <g stroke="#7ab0b8" stroke-width="8" opacity=".65" fill="none">
+      <path d="M180 420L410 205L655 350L875 180L1045 440L670 600L380 540L180 420"/>
+      <path d="M410 205L380 540M655 350L670 600M875 180L670 600"/>
+    </g>
+    <circle cx="180" cy="420" r="58" fill="#f0ad54"/>
+    <path d="M157 421h46M180 398v46M160 400l40 42M200 400l-40 42" stroke="#173b3d" stroke-width="8" stroke-linecap="round"/>
+    <rect x="366" y="192" width="92" height="112" rx="16" fill="#e9dfcd"/>
+    <path d="M391 239l-18 34h20l-12 32 38-48h-23l16-18z" fill="#2c7b72"/>
+    <circle cx="655" cy="350" r="58" fill="#e9dfcd"/><path d="M612 367q17-40 45-40h18q26 0 40 40z" fill="#88afb1"/><circle cx="631" cy="391" r="13" fill="#173b3d"/><circle cx="696" cy="391" r="13" fill="#173b3d"/>
+    <circle cx="706" cy="402" r="27" fill="#67ad79"/>
+    <path d="M694 402l9 9 16-18" fill="none" stroke="#eef4e9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="815" y="114" width="135" height="170" rx="8" fill="#d57b45"/><g fill="#f5d699"><rect x="840" y="150" width="25" height="24"/><rect x="888" y="150" width="25" height="24"/><rect x="840" y="200" width="25" height="24"/><rect x="888" y="200" width="25" height="24"/></g>
+    <rect x="1001" y="358" width="90" height="142" rx="8" fill="#4a756e"/><path d="M1018 493v-90q30-42 58 0v90" fill="none" stroke="#f0ad54" stroke-width="9"/>
+    <circle cx="670" cy="600" r="62" fill="#f3ead8"/><path d="M642 580h56v54h-56z" fill="#7aa5a8"/><path d="M653 600h33M670 583v34" stroke="#f3ead8" stroke-width="7"/>
+    <path d="M378 540h210M670 600v136" stroke="#6c8f91" stroke-width="6" stroke-dasharray="14 16"/>
+    <g stroke="#d9e4df" stroke-width="9" stroke-linecap="round"><path d="M55 825h1090"/><path d="M100 865v260"/><path d="M1050 865v260"/></g>
+    <use href="#engineer" x="820" y="540" width="215" height="415"/>
+    <path d="M820 640q-90-75-205-70" fill="none" stroke="#1d4351" stroke-width="23" stroke-linecap="round"/>
+    <use href="#girl" x="245" y="650" width="200" height="365"/>
+    <use href="#dad" x="450" y="630" width="200" height="390"/>
+    <rect x="8" y="865" width="1184" height="327" fill="#b8b7a7"/>
+    <path d="M60 1030h1080" stroke="#817f73" stroke-width="7"/>
+  </g>
+
+  <g transform="translate(1200,1200)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#173442"/>
+    <g fill="#415c6b"><rect x="25" y="165" width="170" height="430"/><rect x="220" y="255" width="115" height="340"/><rect x="965" y="170" width="150" height="425"/><rect x="1125" y="270" width="60" height="325"/></g>
+    <g fill="#f1cc84" opacity=".8"><rect x="55" y="220" width="16" height="20"/><rect x="115" y="330" width="16" height="20"/><rect x="248" y="310" width="16" height="20"/><rect x="1004" y="230" width="16" height="20"/><rect x="1060" y="340" width="16" height="20"/></g>
+    <path d="M8 620h1184v572H8z" fill="#4c625e"/>
+    <rect x="380" y="250" width="560" height="370" rx="24" fill="#6e8f83"/>
+    <path d="M380 370h560" stroke="#c3d5c4" stroke-width="8"/>
+    <path d="M425 520q85-130 200 0 80 100 270 0" fill="none" stroke="#d3dfcc" stroke-width="15" stroke-linecap="round" opacity=".5"/>
+    <g fill="#f4ce82"><rect x="465" y="310" width="55" height="35" rx="6"/><rect x="560" y="310" width="55" height="35" rx="6"/><rect x="655" y="310" width="55" height="35" rx="6"/><rect x="750" y="310" width="55" height="35" rx="6"/><rect x="845" y="310" width="55" height="35" rx="6"/></g>
+    <path d="M126 665v-300M1110 665v-300" stroke="#b9b6a7" stroke-width="12"/>
+    <path d="M126 365q40-35 80 0" fill="none" stroke="#f2cb84" stroke-width="13"/>
+    <g fill="#f4d590"><circle cx="310" cy="650" r="26"/><circle cx="1040" cy="650" r="26"/></g>
+    <path d="M310 650v285M1040 650v285" stroke="#a9ab9f" stroke-width="12"/>
+    <use href="#battery" x="80" y="690" width="210" height="255"/>
+    <path d="M295 815h185" stroke="#f0ad54" stroke-width="11" marker-end="url(#arrow)"/>
+    <use href="#charger" x="500" y="760" width="125" height="245"/>
+    <use href="#charger" x="680" y="760" width="125" height="245"/>
+    <use href="#charger" x="860" y="760" width="125" height="245"/>
+    <use href="#pause" x="545" y="735" width="70" height="70"/>
+    <use href="#pause" x="725" y="735" width="70" height="70"/>
+    <use href="#pause" x="905" y="735" width="70" height="70"/>
+    <use href="#car" x="955" y="900" width="230" height="105"/>
+    <use href="#girl" x="400" y="810" width="160" height="290"/>
+    <path d="M438 875q-35 35-10 115" fill="none" stroke="#efc29d" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(0,2400)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#1f3e4b"/>
+    <g fill="#4a6270"><rect x="30" y="95" width="145" height="460"/><rect x="190" y="180" width="100" height="375"/><rect x="925" y="110" width="140" height="445"/><rect x="1080" y="210" width="90" height="345"/></g>
+    <g fill="#f3ce87" opacity=".82"><rect x="60" y="150" width="16" height="20"/><rect x="115" y="265" width="16" height="20"/><rect x="218" y="235" width="16" height="20"/><rect x="960" y="170" width="16" height="20"/><rect x="1020" y="300" width="16" height="20"/></g>
+    <circle cx="1000" cy="105" r="43" fill="#f2c985"/>
+    <circle cx="855" cy="125" r="4" fill="#f7e1ae"/><circle cx="760" cy="85" r="3" fill="#f7e1ae"/><circle cx="610" cy="130" r="4" fill="#f7e1ae"/><circle cx="460" cy="75" r="3" fill="#f7e1ae"/>
+    <rect x="8" y="550" width="1184" height="642" fill="#61756d"/>
+    <path d="M8 730h1184v280H8z" fill="#415553"/>
+    <rect x="92" y="425" width="670" height="62" rx="8" fill="#d8c7aa"/>
+    <use href="#panel" x="170" y="280" width="500" height="210"/>
+    <use href="#battery" x="60" y="675" width="150" height="190"/>
+    <use href="#charger" x="230" y="705" width="105" height="205"/>
+    <use href="#charger" x="390" y="705" width="105" height="205"/>
+    <use href="#charger" x="550" y="705" width="105" height="205"/>
+    <g fill="#62b67a"><circle cx="282" cy="752" r="20"/><circle cx="442" cy="752" r="20"/><circle cx="602" cy="752" r="20"/></g>
+    <path d="M282 752v-18M442 752v-18M602 752v-18" stroke="#e9f0dc" stroke-width="6"/>
+    <use href="#car" x="255" y="835" width="330" height="150"/>
+    <path d="M420 835v-110" stroke="#f0ad54" stroke-width="8" stroke-dasharray="12 14"/>
+    <use href="#dad" x="730" y="720" width="160" height="320"/>
+    <use href="#engineer" x="875" y="700" width="175" height="340"/>
+    <path d="M925 775l32-28" stroke="#62b67a" stroke-width="17" stroke-linecap="round"/>
+    <use href="#girl" x="930" y="810" width="155" height="280"/>
+    <path d="M1048 870l72-88" stroke="#d8c7aa" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="1125" cy="766" rx="30" ry="52" fill="none" stroke="#d8c7aa" stroke-width="9" transform="rotate(-35 1125 766)"/>
+    <path d="M1100 758l45 18" stroke="#d8c7aa" stroke-width="4"/>
+  </g>
+
+  <g transform="translate(1200,2400)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#e9dfcb"/>
+    <rect x="8" y="8" width="1184" height="560" fill="#c8d7d1"/>
+    <path d="M8 560h1184v624H8z" fill="#d9c9aa"/>
+    <rect x="65" y="85" width="455" height="380" rx="14" fill="#eaf0e7"/>
+    <path d="M65 85v380M520 85v380" stroke="#879c91" stroke-width="12"/>
+    <path d="M65 275h455" stroke="#879c91" stroke-width="12"/>
+    <g fill="#7b918a"><rect x="92" y="112" width="140" height="126"/><rect x="350" y="300" width="140" height="125"/></g>
+    <path d="M92 400h390" stroke="#9e967f" stroke-width="12"/>
+    <rect x="760" y="120" width="320" height="310" rx="10" fill="#f7f0df" stroke="#a9987d" stroke-width="7"/>
+    <path d="M805 180h230M805 235h190M805 290h215M805 345h150" stroke="#c6bba5" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="1002" cy="180" r="18" fill="#f0ad54"/>
+    <path d="M1002 180l85-55" stroke="#577871" stroke-width="7"/>
+    <rect x="250" y="640" width="700" height="105" rx="16" fill="#f8f1e0" stroke="#a9987d" stroke-width="8"/>
+    <path d="M310 745v210M890 745v210" stroke="#9a856a" stroke-width="20"/>
+    <path d="M430 640l-20-120h280l-35 120z" fill="#2b6477" stroke="#5b7c7a" stroke-width="5"/>
+    <path d="M458 540l-8-42M545 540l-8-42M632 540l-8-42" stroke="#597b78" stroke-width="8"/>
+    <rect x="748" y="495" width="110" height="130" rx="14" fill="#1e6670"/>
+    <path d="M795 515l-21 43h18l-15 37 44-55h-23l16-18z" fill="#f0ad54"/>
+    <path d="M470 640v-70h30q22-35 45 0h25v70z" fill="#d7e1dc"/>
+    <circle cx="495" cy="645" r="18" fill="#24353e"/><circle cx="550" cy="645" r="18" fill="#24353e"/>
+    <circle cx="790" cy="560" r="24" fill="#f6d68e"/><path d="M790 640v-55" stroke="#7e8f86" stroke-width="8"/>
+    <path d="M470 520q150-80 285 0" fill="none" stroke="#e6874c" stroke-width="8" stroke-linecap="round"/>
+    <use href="#girl" x="515" y="560" width="170" height="310"/>
+    <path d="M558 625l-160-30" stroke="#efc29d" stroke-width="16" stroke-linecap="round"/>
+    <path d="M635 630l165 30" stroke="#efc29d" stroke-width="16" stroke-linecap="round"/>
+    <use href="#dad" x="830" y="620" width="180" height="350"/>
+    <circle cx="300" cy="700" r="54" fill="#efc29d"/><path d="M246 700q5-57 54-57 48 0 54 57-30-15-54-9-25-6-54 9z" fill="#34353d"/>
+    <circle cx="278" cy="700" r="4" fill="#20313d"/><circle cx="310" cy="700" r="4" fill="#20313d"/>
+    <rect x="264" y="748" width="72" height="165" rx="28" fill="#78918a"/>
+    <circle cx="1015" cy="680" r="52" fill="#efc29d"/><path d="M963 680q4-54 52-54 37 0 48 38-35-16-100 16z" fill="#2c2f39"/>
+    <circle cx="994" cy="682" r="4" fill="#20313d"/><circle cx="1027" cy="682" r="4" fill="#20313d"/>
+    <rect x="982" y="730" width="68" height="180" rx="24" fill="#6b827c"/>
+    <rect x="8" y="1035" width="1184" height="149" fill="#c7b692"/>
+  </g>
+</svg>

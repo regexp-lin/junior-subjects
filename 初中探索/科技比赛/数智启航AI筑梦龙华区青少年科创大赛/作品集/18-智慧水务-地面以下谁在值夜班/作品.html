@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>地面以下，谁在值夜班｜龙华智慧水务的六格想象</title>
+  <style>
+    :root { color-scheme: light; --ink: #18393a; --muted: #5b706e; --accent: #bf6b4e; --green: #286c5b; --paper: #f7f3e8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #d8e2dd; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 36px 42px 28px; background: var(--paper); box-shadow: 0 12px 40px #18393a26; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #a9b9ad; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 0; font: 700 clamp(28px, 4vw, 42px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .02em; }
+    .intro { max-width: 70ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .mark { display: grid; place-items: center; width: 92px; height: 92px; border: 1px solid #cf9d86; border-radius: 50%; color: var(--accent); font: 700 15px/1.45 "Songti SC", serif; text-align: center; }
+    .question { margin: 17px 0 20px; color: var(--green); font: 700 17px/1.6 "Songti SC", "STSong", serif; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 1 / 1; background-image: url("六格插画.png"), url("六格分镜.svg"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #cbd2ca; border-radius: 3px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--accent); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: var(--green); font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 12px; border-top: 1px solid #a9b9ad; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: var(--green); color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 29px; } .intro { font-size: 12px; } .mark { display: grid; width: 62px; height: 62px; font-size: 12px; } .question { margin: 9px 0 12px; font-size: 14px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 智慧水务 / 地面之下的城市</p>
+      <h1>地面以下，谁在值夜班</h1>
+      <p class="intro">脚下是一座湿地公园，地下是一座水质净化厂。很多看不见的设备，正在让风险在变成事故之前被看见。</p>
+    </div>
+    <div class="mark" aria-hidden="true">地下<br>守望</div>
+  </header>
+  <p class="question">当屏幕报警时，为什么还要有人走到设备旁边？</p>
+  <section class="panels" aria-label="章阁水质净化厂地下治污、地上湿地与人机复核的六格故事">
+    <article class="panel"><div class="scene s1" role="img" aria-label="傍晚女孩和妈妈走过湿地公园的木栈道，芦苇与水鸟围绕" data-number="01"></div><h2>一、脚下有一座公园</h2><p>傍晚，女孩和妈妈在湿地公园散步。水面很安静，芦苇里偶尔飞起几只鸟。</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="剖面展示湿地下的处理池、管道、传感器和控制屏" data-number="02"></div><h2>二、城市藏在下面</h2><p>画面从草地切开：地下有管道、处理池和传感器，还有一块亮着的控制屏。</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="深夜控制室里，进水数据波动，一个黄色预警点闪烁" data-number="03"></div><h2>三、深夜的数据波动</h2><p>凌晨，进水数据忽然变化。系统预测并调整工艺，同时把一条可疑读数标黄。</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="值班员在设备旁用移动终端轻触读取状态并取水样" data-number="04"></div><h2>四、去现场问一问</h2><p>值班员赶到设备旁，用移动终端轻触读取状态，又取出一瓶水样。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="值班员和实验人员核对水样与系统数据，控制屏亮起绿色确认灯" data-number="05"></div><h2>五、数据和人互相确认</h2><p>水样结果与设备状态被一起核对。处理过程重新稳定，屏幕亮起确认信号。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="清晨湿地公园中维护人员从地下出口走出，女孩和妈妈望向他" data-number="06"></div><h2>六、天亮了，公园照常开放</h2><p>清晨，维护人员从地下出口走出。女孩第一次知道，昨晚有人机一起值了一班。</p></article>
+  </section>
+  <footer>
+    <p><strong>龙华背景：</strong>章阁综合水质净化厂全地下建厂、上盖复绿，设计日处理工业废水 4.5 万吨，出水达到地表水Ⅲ类标准；智慧运维接入鸿蒙系统，融合 AI 算法、物联感知和智能预警。龙华水系发达，拥有 16 座水库、23 条河流及 8700 公里供排水管网。详见同目录资料说明。</p>
+    <p><strong>创意边界：</strong>女孩、妈妈、值班员、夜间数据波动与本次取样复核均为虚构，不代表真实水厂事件。作品经过简化，不构成任何水务操作规程。</p>
+    <p><strong>画面说明：</strong>当前显示的是分镜稿（六格分镜.svg）。把 AI 生成的六格插画（2 列 × 3 行、方格，与分镜稿同样的构图）命名为“六格插画.png”放进本目录后，网页会自动优先显示它。</p>
+    <p><strong>制作说明：</strong>AI 助手创作示范；正式参赛请核对学校规则，由学生独立创作并如实保存过程。</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>
