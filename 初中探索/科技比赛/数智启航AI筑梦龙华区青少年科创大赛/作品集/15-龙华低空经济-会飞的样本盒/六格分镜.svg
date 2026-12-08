@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 3600" width="2400" height="3600" role="img" aria-label="《会飞的样本盒》六格分镜稿">
+  <defs>
+    <symbol id="girl" viewBox="0 0 160 300">
+      <rect x="16" y="128" width="30" height="66" rx="13" fill="#e08a3c"/>
+      <rect x="48" y="198" width="21" height="90" rx="9" fill="#2b3a4c"/><rect x="91" y="198" width="21" height="90" rx="9" fill="#2b3a4c"/>
+      <rect x="42" y="276" width="32" height="16" rx="7" fill="#1f2b38"/><rect x="86" y="276" width="32" height="16" rx="7" fill="#1f2b38"/>
+      <rect x="40" y="118" width="80" height="92" rx="26" fill="#35597e"/>
+      <rect x="26" y="128" width="17" height="64" rx="8" fill="#35597e"/><rect x="117" y="128" width="17" height="64" rx="8" fill="#35597e"/>
+      <circle cx="34" cy="196" r="9" fill="#f2cfae"/><circle cx="126" cy="196" r="9" fill="#f2cfae"/>
+      <rect x="70" y="104" width="20" height="20" fill="#f2cfae"/>
+      <circle cx="80" cy="72" r="38" fill="#33333d"/>
+      <ellipse cx="80" cy="86" rx="31" ry="33" fill="#f2cfae"/>
+      <rect x="40" y="70" width="11" height="30" rx="5" fill="#33333d"/><rect x="109" y="70" width="11" height="30" rx="5" fill="#33333d"/>
+      <circle cx="70" cy="82" r="3.6" fill="#26364a"/><circle cx="92" cy="82" r="3.6" fill="#26364a"/>
+      <path d="M73 95q7 6 15 0" stroke="#26364a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="girl-sit" viewBox="0 0 220 200">
+      <rect x="120" y="150" width="80" height="18" rx="9" fill="#2b3a4c"/>
+      <rect x="180" y="160" width="18" height="38" rx="8" fill="#2b3a4c"/>
+      <rect x="40" y="96" width="76" height="74" rx="24" fill="#35597e"/>
+      <rect x="16" y="104" width="34" height="58" rx="14" fill="#e08a3c"/>
+      <rect x="108" y="104" width="60" height="16" rx="8" fill="#35597e"/>
+      <circle cx="170" cy="112" r="10" fill="#f2cfae"/>
+      <rect x="66" y="80" width="20" height="20" fill="#f2cfae"/>
+      <circle cx="76" cy="52" r="36" fill="#33333d"/>
+      <ellipse cx="76" cy="66" rx="29" ry="31" fill="#f2cfae"/>
+      <rect x="39" y="52" width="11" height="28" rx="5" fill="#33333d"/><rect x="102" y="52" width="11" height="28" rx="5" fill="#33333d"/>
+      <circle cx="66" cy="62" r="3.6" fill="#26364a"/><circle cx="87" cy="62" r="3.6" fill="#26364a"/>
+      <path d="M69 75q7 6 15 0" stroke="#26364a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="medic" viewBox="0 0 160 300">
+      <rect x="46" y="200" width="22" height="90" rx="9" fill="#46586b"/><rect x="92" y="200" width="22" height="90" rx="9" fill="#46586b"/>
+      <rect x="40" y="276" width="33" height="16" rx="7" fill="#1f2b38"/><rect x="87" y="276" width="33" height="16" rx="7" fill="#1f2b38"/>
+      <rect x="34" y="112" width="92" height="100" rx="22" fill="#f2f6f8"/>
+      <path d="M80 112v100M34 140h92" stroke="#c7d6de" stroke-width="5"/>
+      <rect x="66" y="150" width="28" height="40" rx="6" fill="#4f7ab5"/>
+      <rect x="20" y="124" width="17" height="70" rx="8" fill="#f2f6f8"/>
+      <rect x="123" y="124" width="17" height="70" rx="8" fill="#f2f6f8"/>
+      <circle cx="28" cy="198" r="9" fill="#f2cfae"/><circle cx="132" cy="198" r="9" fill="#f2cfae"/>
+      <rect x="70" y="98" width="20" height="20" fill="#f2cfae"/>
+      <circle cx="80" cy="68" r="36" fill="#f2cfae"/>
+      <path d="M44 66a36 36 0 0 1 72 0c0-26-13-38-36-38s-36 12-36 38z" fill="#2f2f38"/>
+      <circle cx="70" cy="70" r="3.6" fill="#26364a"/><circle cx="92" cy="70" r="3.6" fill="#26364a"/>
+      <path d="M73 84q7 6 15 0" stroke="#26364a" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="drone" viewBox="0 0 280 140">
+      <rect x="104" y="48" width="72" height="46" rx="16" fill="#f2b13c"/>
+      <g stroke="#d99a2c" stroke-width="9" stroke-linecap="round">
+        <path d="M112 56L64 30M168 56l48-26M112 86L64 112M168 86l48 26"/>
+      </g>
+      <g fill="none" stroke="#6b7c8d" stroke-width="7" stroke-linecap="round">
+        <ellipse cx="60" cy="26" rx="34" ry="8"/><ellipse cx="220" cy="26" rx="34" ry="8"/>
+        <ellipse cx="60" cy="116" rx="34" ry="8"/><ellipse cx="220" cy="116" rx="34" ry="8"/>
+      </g>
+      <rect x="122" y="94" width="36" height="30" rx="6" fill="#4f7ab5"/>
+      <rect x="128" y="124" width="24" height="8" rx="3" fill="#9fb0bd"/>
+    </symbol>
+    <symbol id="samplebox" viewBox="0 0 90 70">
+      <rect x="4" y="16" width="82" height="50" rx="7" fill="#4f7ab5"/>
+      <rect x="0" y="4" width="90" height="20" rx="6" fill="#fdfaf3"/>
+      <rect x="30" y="-6" width="30" height="12" rx="6" fill="#9fb0bd"/>
+      <rect x="18" y="36" width="26" height="8" rx="4" fill="#cfe6f2"/>
+    </symbol>
+    <symbol id="rider" viewBox="0 0 150 170">
+      <rect x="24" y="66" width="78" height="70" rx="26" fill="#35597e"/>
+      <rect x="86" y="78" width="58" height="16" rx="8" fill="#35597e"/>
+      <circle cx="146" cy="86" r="10" fill="#f2cfae"/>
+      <circle cx="56" cy="34" r="28" fill="#e08a3c"/>
+      <path d="M28 34a28 28 0 0 1 56 0z" fill="#f2b13c"/>
+      <rect x="26" y="30" width="60" height="10" rx="5" fill="#f6e2b8"/>
+      <rect x="46" y="130" width="26" height="36" rx="10" fill="#2b3a4c"/>
+    </symbol>
+    <symbol id="scooter" viewBox="0 0 300 150">
+      <circle cx="62" cy="112" r="34" fill="#2b3a4c"/><circle cx="62" cy="112" r="14" fill="#9fb0bd"/>
+      <circle cx="248" cy="112" r="34" fill="#2b3a4c"/><circle cx="248" cy="112" r="14" fill="#9fb0bd"/>
+      <path d="M62 112h120l40-56" stroke="#5b6b7c" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M120 112q20-34 56-34h44" stroke="#e08a3c" stroke-width="20" fill="none" stroke-linecap="round"/>
+      <rect x="214" y="46" width="46" height="10" rx="5" fill="#2b3a4c"/>
+    </symbol>
+  </defs>
+  <rect width="2400" height="3600" fill="#f7f2e6"/>
+
+  <g transform="translate(0,0)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#edf2f5"/>
+    <rect x="8" y="900" width="1184" height="292" fill="#dde6eb"/>
+    <path d="M8 900h1184" stroke="#c7d6de" stroke-width="6"/>
+    <rect x="60" y="150" width="300" height="470" rx="10" fill="#2a3a55"/>
+    <g fill="#f6d79a"><rect x="90" y="330" width="14" height="18"/><rect x="150" y="270" width="14" height="18"/>
+      <rect x="220" y="370" width="14" height="18"/><rect x="290" y="300" width="14" height="18"/><rect x="200" y="470" width="14" height="18"/></g>
+    <path d="M60 150v470M360 150v470M60 380h300" stroke="#edf2f5" stroke-width="10"/>
+    <rect x="430" y="150" width="180" height="330" rx="8" fill="#dbe6ec"/>
+    <rect x="500" y="180" width="40" height="120" rx="6" fill="#cfe6f2"/>
+    <rect x="660" y="150" width="180" height="330" rx="8" fill="#dbe6ec"/>
+    <rect x="730" y="180" width="40" height="120" rx="6" fill="#cfe6f2"/>
+    <circle cx="1020" cy="230" r="52" fill="#fdfaf3" stroke="#9fb0bd" stroke-width="8"/>
+    <path d="M1020 230v-30M1020 230l24 16" stroke="#26364a" stroke-width="7" stroke-linecap="round"/>
+    <use href="#medic" x="320" y="560" width="240" height="360"/>
+    <use href="#samplebox" x="510" y="700" width="76" height="60"/>
+    <rect x="800" y="884" width="360" height="22" rx="8" fill="#c59a6b"/>
+    <rect x="826" y="906" width="16" height="280" fill="#a8794f"/>
+    <rect x="1118" y="906" width="16" height="280" fill="#a8794f"/>
+    <use href="#girl-sit" x="770" y="596" width="330" height="300"/>
+  </g>
+
+  <g transform="translate(1200,0)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#cdd9e8"/>
+    <rect x="8" y="8" width="1184" height="470" fill="#a9bed6"/>
+    <g fill="#8494ad">
+      <rect x="20" y="520" width="120" height="380"/><rect x="160" y="600" width="90" height="300"/>
+      <rect x="270" y="480" width="130" height="420"/><rect x="860" y="560" width="110" height="340"/>
+      <rect x="990" y="470" width="140" height="430"/>
+    </g>
+    <rect x="8" y="900" width="1184" height="292" fill="#d9d2c4"/>
+    <path d="M8 900h1184" stroke="#c2b8a4" stroke-width="6"/>
+    <ellipse cx="600" cy="990" rx="260" ry="72" fill="none" stroke="#e08a3c" stroke-width="9" stroke-dasharray="30 22"/>
+    <use href="#drone" x="455" y="796" width="290" height="145"/>
+    <g stroke="#7d8ea1" stroke-width="8" fill="none" stroke-linecap="round">
+      <path d="M60 190q90-40 180 0t180 0"/>
+      <path d="M100 250q80-34 160 0t160 0"/>
+      <path d="M150 320q70-30 140 0t140 0"/>
+    </g>
+    <rect x="1000" y="470" width="14" height="440" fill="#9fb0bd"/>
+    <rect x="930" y="380" width="150" height="110" rx="10" fill="#2b3a4c"/>
+    <path d="M1005 410l40 62h-80z" fill="#e08a3c"/>
+    <rect x="1000" y="424" width="10" height="28" rx="5" fill="#fdfaf3"/>
+    <circle cx="1005" cy="462" r="6" fill="#fdfaf3"/>
+    <use href="#girl" x="110" y="690" width="180" height="280"/>
+    <use href="#medic" x="300" y="680" width="180" height="280"/>
+  </g>
+
+  <g transform="translate(0,1200)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#d8e2ee"/>
+    <g fill="#8494ad">
+      <rect x="20" y="380" width="150" height="480"/><rect x="190" y="480" width="110" height="380"/>
+      <rect x="860" y="420" width="130" height="440"/><rect x="1010" y="500" width="160" height="360"/>
+    </g>
+    <rect x="8" y="860" width="1184" height="332" fill="#55627a"/>
+    <path d="M8 860h1184" stroke="#465269" stroke-width="6"/>
+    <g stroke="#fdfaf3" stroke-width="8" stroke-linecap="round"><path d="M60 1040h90"/><path d="M250 1040h90"/><path d="M440 1040h90"/><path d="M630 1040h90"/><path d="M820 1040h90"/><path d="M1010 1040h90"/></g>
+    <use href="#scooter" x="420" y="700" width="440" height="220"/>
+    <use href="#rider" x="540" y="576" width="215" height="244"/>
+    <use href="#samplebox" x="700" y="656" width="78" height="62"/>
+    <use href="#medic" x="140" y="520" width="250" height="375"/>
+    <rect x="352" y="700" width="110" height="18" rx="9" fill="#f2f6f8"/>
+    <circle cx="466" cy="709" r="11" fill="#f2cfae"/>
+    <use href="#girl" x="820" y="620" width="220" height="300"/>
+  </g>
+
+  <g transform="translate(1200,1200)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#cdd9e8"/>
+    <g fill="#6f8099">
+      <rect x="30" y="180" width="150" height="820"/><rect x="200" y="320" width="120" height="680"/>
+      <rect x="340" y="120" width="170" height="880"/><rect x="540" y="360" width="110" height="640"/>
+      <rect x="680" y="240" width="160" height="760"/><rect x="870" y="420" width="120" height="580"/>
+      <rect x="1010" y="300" width="160" height="700"/>
+    </g>
+    <g fill="#f6d79a" opacity=".8">
+      <rect x="60" y="240" width="18" height="24"/><rect x="120" y="340" width="18" height="24"/>
+      <rect x="380" y="200" width="18" height="24"/><rect x="440" y="420" width="18" height="24"/>
+      <rect x="720" y="320" width="18" height="24"/><rect x="790" y="540" width="18" height="24"/>
+      <rect x="1050" y="380" width="18" height="24"/><rect x="1110" y="620" width="18" height="24"/>
+    </g>
+    <use href="#drone" x="420" y="250" width="300" height="150"/>
+    <use href="#samplebox" x="548" y="394" width="44" height="34"/>
+    <path d="M0 1000L1200 840v352H0z" fill="#55627a"/>
+    <path d="M0 1000L1200 840" stroke="#465269" stroke-width="7"/>
+    <g stroke="#fdfaf3" stroke-width="9" stroke-linecap="round"><path d="M120 1130h110"/><path d="M330 1090h110"/><path d="M540 1050h110"/></g>
+    <use href="#scooter" x="520" y="930" width="400" height="200"/>
+    <use href="#rider" x="620" y="818" width="195" height="221"/>
+  </g>
+
+  <g transform="translate(0,2400)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#eef3f6"/>
+    <rect x="8" y="880" width="1184" height="312" fill="#dde6eb"/>
+    <rect x="8" y="860" width="1184" height="26" fill="#cfe6f2"/>
+    <rect x="60" y="150" width="230" height="420" rx="10" fill="#2a3a55"/>
+    <g fill="#f6d79a"><rect x="90" y="300" width="14" height="18"/><rect x="160" y="240" width="14" height="18"/><rect x="230" y="360" width="14" height="18"/></g>
+    <path d="M60 150v420M290 150v420M60 360h230" stroke="#eef3f6" stroke-width="10"/>
+    <use href="#medic" x="340" y="470" width="260" height="390"/>
+    <rect x="452" y="700" width="110" height="140" rx="8" fill="#fdfaf3" stroke="#9fb0bd" stroke-width="6" transform="rotate(-8 507 770)"/>
+    <g fill="#c7d6de"><rect x="472" y="724" width="70" height="9" rx="4"/><rect x="472" y="746" width="56" height="9" rx="4"/><rect x="472" y="768" width="64" height="9" rx="4"/></g>
+    <ellipse cx="800" cy="560" rx="320" ry="300" fill="#fbecc8" opacity=".5"/>
+    <rect x="700" y="740" width="200" height="120" rx="10" fill="#4f7ab5"/>
+    <rect x="694" y="722" width="212" height="26" rx="8" fill="#fdfaf3"/>
+    <g fill="#c96a6a"><rect x="722" y="760" width="22" height="70" rx="8"/><rect x="760" y="760" width="22" height="70" rx="8"/></g>
+    <g fill="#e8bd97"><rect x="798" y="760" width="22" height="70" rx="8"/><rect x="836" y="760" width="22" height="70" rx="8"/></g>
+    <use href="#girl" x="930" y="620" width="220" height="330"/>
+  </g>
+
+  <g transform="translate(1200,2400)">
+    <rect x="8" y="8" width="1184" height="1184" rx="10" fill="#f1e7d8"/>
+    <rect x="60" y="90" width="520" height="480" rx="10" fill="#cdd9e8"/>
+    <rect x="60" y="90" width="520" height="200" fill="#a9bed6"/>
+    <g fill="#8494ad"><rect x="80" y="330" width="90" height="240"/><rect x="190" y="270" width="80" height="300"/><rect x="290" y="350" width="100" height="220"/><rect x="420" y="300" width="140" height="270"/></g>
+    <path d="M60 90v480M580 90v480M60 330h520" stroke="#f1e7d8" stroke-width="12"/>
+    <use href="#drone" x="240" y="150" width="150" height="75"/>
+    <rect x="8" y="700" width="1184" height="492" fill="#e3d3b5"/>
+    <path d="M8 700h1184" stroke="#cbb894" stroke-width="8"/>
+    <ellipse cx="620" cy="830" rx="440" ry="220" fill="#fbecc8" opacity=".6"/>
+    <use href="#girl-sit" x="180" y="470" width="330" height="300"/>
+    <g transform="translate(600,760)">
+      <path d="M0 40q150-52 300 0v150H0z" fill="#fdfaf3"/>
+      <path d="M150 40v150" stroke="#dcd5c4" stroke-width="6"/>
+      <g stroke="#5b86ad" stroke-width="7" fill="none" stroke-linecap="round">
+        <path d="M40 116h64M72 96v40M104 96v40"/>
+      </g>
+      <circle cx="72" cy="84" r="14" fill="#e08a3c"/>
+      <g fill="#d8d2c2"><rect x="186" y="70" width="92" height="10" rx="5"/><rect x="186" y="96" width="70" height="10" rx="5"/><rect x="186" y="122" width="84" height="10" rx="5"/></g>
+    </g>
+    <rect x="430" y="800" width="16" height="120" rx="8" fill="#e08a3c" transform="rotate(38 430 800)"/>
+  </g>
+</svg>

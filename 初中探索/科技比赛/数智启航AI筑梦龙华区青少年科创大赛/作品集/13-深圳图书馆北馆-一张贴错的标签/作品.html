@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一张贴错的标签｜深圳图书馆北馆的想象</title>
+  <style>
+    :root { color-scheme: light; --ink: #24384c; --muted: #5a6b78; --accent: #b7661f; --paper: #fdfaf3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e7eef2; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 36px 42px 28px; background: var(--paper); box-shadow: 0 12px 40px #27354126; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #d9c3a4; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 70ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .mark { display: grid; place-items: center; width: 86px; height: 86px; border: 1px solid #d6a472; border-radius: 50%; color: var(--accent); font: 700 16px/1.4 "Songti SC", serif; text-align: center; }
+    .question { margin: 17px 0 20px; color: var(--accent); font: 700 17px/1.6 "Songti SC", "STSong", serif; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 1 / 1; background-image: url("六格插画.png"), url("六格分镜.svg"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #d7d6cb; border-radius: 3px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--accent); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: #2f5573; font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 12px; border-top: 1px solid #d9c3a4; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: #2f5573; color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .mark { display: grid; width: 62px; height: 62px; font-size: 12px; } .question { margin: 9px 0 12px; font-size: 14px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 智慧阅读 / 北馆的一次借还</p>
+      <h1>一张贴错的标签</h1>
+      <p class="intro">在龙华的深圳图书馆北馆，书会自己"走"到你手里。可偶尔，有一本书需要有人多看一眼。</p>
+    </div>
+    <div class="mark" aria-hidden="true">多看<br>一眼</div>
+  </header>
+  <p class="question">当机器把一切都安排好，还需要谁来多看一眼？</p>
+  <section class="panels" aria-label="关于标签与细心的六格故事">
+    <article class="panel"><div class="scene s1" role="img" aria-label="女孩在北馆大厅对着数字人馆员说话" data-number="01"></div><h2>一、我把书交给"小图"</h2><p>第一次来北馆，女孩对着数字人馆员说出书名，屏幕立刻弹出了书的封面。</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="女孩在玻璃外看堆垛机在高架之间取书箱" data-number="02"></div><h2>二、地下的魔法藏书阁</h2><p>地下十几米，堆垛机在层高 18 米的货架间穿梭，把书箱稳稳取下来。</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="轨道小车把书箱送到取书柜" data-number="03"></div><h2>三、八分钟之后</h2><p>轨道小车沿轨道把书箱送到二楼取书柜。她伸手拿到了想要的那本。</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="女孩在归还台旁发现一本书的标签与内容不符" data-number="04"></div><h2>四、可是它送错了地方</h2><p>还书时她发现：这本讲深圳老桥的书，标签却写着"天文"。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="女孩和志愿者一起用放大镜核对书号并重新贴标签" data-number="05"></div><h2>五、多看一眼</h2><p>她请志愿者帮忙，用放大镜对照书脊上的书号，重新贴好标签。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="书回到正确的书架，女孩在笔记本上画着标签" data-number="06"></div><h2>六、书找到了位置</h2><p>书回到"深圳风物"那一格。她在本子上画下一个小标签：机器认标签，人认内容。</p></article>
+  </section>
+  <footer>
+    <p><strong>龙华背景：</strong>深圳图书馆北馆位于龙华区，地下设全国最大的地下智能立体书库，每册图书植入智能芯片，读者线上下单后由轨道小车送达，详见同目录资料说明。</p>
+    <p><strong>创意边界：</strong>人物、贴错的标签、相遇与对话均为虚构，不代表真实图书馆的流程或问题。</p>
+    <p><strong>画面说明：</strong>当前显示的是分镜稿（六格分镜.svg）。把 AI 生成的六格插画（2 列 × 3 行、方格）命名为"六格插画.png"放进本目录后，网页会自动优先显示它。</p>
+    <p><strong>制作说明：</strong>AI 助手创作示范；正式参赛请核对学校规则，由学生独立创作并如实保存过程。</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>

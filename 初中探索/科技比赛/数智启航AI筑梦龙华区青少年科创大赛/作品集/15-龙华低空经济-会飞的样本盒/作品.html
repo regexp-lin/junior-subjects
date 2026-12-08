@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>会飞的样本盒｜龙华低空经济的想象</title>
+  <style>
+    :root { color-scheme: light; --ink: #1f3040; --muted: #57697a; --accent: #b06a12; --paper: #fdfaf3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e6eaef; color: var(--ink); font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+    .sheet { max-width: 1150px; margin: 24px auto; padding: 36px 42px 28px; background: var(--paper); box-shadow: 0 12px 40px #27354126; }
+    header { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end; padding-bottom: 17px; border-bottom: 2px solid #dcc9a6; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+    h1 { margin: 0; font: 700 clamp(30px, 4vw, 44px)/1.2 "Songti SC", "STSong", serif; letter-spacing: .04em; }
+    .intro { max-width: 70ch; margin: 12px 0 0; font-size: 15px; line-height: 1.8; }
+    .mark { display: grid; place-items: center; width: 86px; height: 86px; border: 1px solid #d6a472; border-radius: 50%; color: var(--accent); font: 700 16px/1.4 "Songti SC", serif; text-align: center; }
+    .question { margin: 17px 0 20px; color: var(--accent); font: 700 17px/1.6 "Songti SC", "STSong", serif; }
+    .panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 17px; }
+    .panel { min-width: 0; break-inside: avoid; }
+    .scene { position: relative; aspect-ratio: 1 / 1; background-image: url("六格插画.png"), url("六格分镜.svg"); background-size: 200% 300%; background-repeat: no-repeat; border: 1px solid #d7d6cb; border-radius: 3px; }
+    .scene::before { content: attr(data-number); position: absolute; left: 8px; top: 8px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--paper); color: var(--accent); font-size: 12px; font-weight: 800; box-shadow: 0 1px 5px #0003; }
+    .s1 { background-position: 0% 0%; } .s2 { background-position: 100% 0%; }
+    .s3 { background-position: 0% 50%; } .s4 { background-position: 100% 50%; }
+    .s5 { background-position: 0% 100%; } .s6 { background-position: 100% 100%; }
+    h2 { margin: 9px 0 4px; color: #2a4b6b; font-size: 15px; }
+    .panel p { margin: 0; font-size: 13px; line-height: 1.65; }
+    footer { margin-top: 20px; padding-top: 12px; border-top: 1px solid #dcc9a6; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    footer p { margin: 3px 0; }
+    .actions { margin-top: 15px; }
+    button { padding: 8px 16px; border: 0; border-radius: 4px; background: #2a4b6b; color: white; cursor: pointer; font: inherit; }
+    button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 780px) { .sheet { margin: 0; padding: 28px 22px; } .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 500px) { header { grid-template-columns: 1fr; } .mark { display: none; } .panels { grid-template-columns: 1fr; } }
+    @page { size: A4; margin: 10mm; }
+    @media print { body { background: white; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .sheet { max-width: none; margin: 0; padding: 0; box-shadow: none; } header { padding-bottom: 10px; } h1 { font-size: 30px; } .intro { font-size: 12px; } .mark { display: grid; width: 62px; height: 62px; font-size: 12px; } .question { margin: 9px 0 12px; font-size: 14px; } .panels { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } h2 { margin: 5px 0 2px; font-size: 12px; } .panel p, footer { font-size: 10px; } footer { margin-top: 10px; padding-top: 6px; } .actions { display: none; } }
+  </style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <div>
+      <p class="eyebrow">龙华 · 低空经济 / 一份样本的旅程</p>
+      <h1>会飞的样本盒</h1>
+      <p class="intro">在龙华，一份医疗样本可以"飞"过街区。但真正让它准时到达的，是一整条有人接手的路。</p>
+    </div>
+    <div class="mark" aria-hidden="true">快在<br>接力</div>
+  </header>
+  <p class="question">救回时间的，到底是一架无人机，还是一整条链条？</p>
+  <section class="panels" aria-label="关于样本运送与接力的六格故事">
+    <article class="panel"><div class="scene s1" role="img" aria-label="医院走廊里护士捧着蓝色样本盒，女孩坐在长椅上等待" data-number="01"></div><h2>一、一分钟也不能等</h2><p>叔叔因为心梗被送进医院。检验科需要一份血样，护士把样本放进保温箱。</p></article>
+    <article class="panel"><div class="scene s2" role="img" aria-label="楼顶起飞点上的黄色无人机，旁边是风大不能飞的提示牌" data-number="02"></div><h2>二、可是风太大</h2><p>楼下的无人机已经等着。屏幕提示：风力超出条件，今天不能起飞。</p></article>
+    <article class="panel"><div class="scene s3" role="img" aria-label="快递员骑电动车接过蓝色样本盒" data-number="03"></div><h2>三、地面先接上</h2><p>一位快递员接过保温箱，骑上电动车，钻进傍晚的车流里。</p></article>
+    <article class="panel"><div class="scene s4" role="img" aria-label="无人机飞在楼宇之间，地面上的电动车同时在跑" data-number="04"></div><h2>四、天上地上一起走</h2><p>风小了一些，无人机重新起飞。天空和街道，两条路同时赶时间。</p></article>
+    <article class="panel"><div class="scene s5" role="img" aria-label="检验科里医生拿着报告，旁边的女孩松了一口气" data-number="05"></div><h2>五、幸好送到了</h2><p>结果出来得比预想的快。医生说：幸好样本及时送到。</p></article>
+    <article class="panel"><div class="scene s6" role="img" aria-label="女孩在窗边写着笔记，窗外有一架无人机飞过" data-number="06"></div><h2>六、写进本子里的话</h2><p>她在笔记上画了一架小无人机，写道：真正快的，不是一架无人机，是接力。</p></article>
+  </section>
+  <footer>
+    <p><strong>龙华背景：</strong>龙华区中心医院联手龙华数据公司、美团无人机，让医疗检测样本"飞"起来，送检时间从 20—30 分钟压缩至 3—7 分钟；龙华已建成 225 处无人机起降设施，开通低空航线 145 条。详见同目录资料说明。</p>
+    <p><strong>创意边界：</strong>人物、事件、天气与路线均为虚构，不代表真实的一次送检，也不构成任何医疗或急救建议。</p>
+    <p><strong>画面说明：</strong>当前显示的是分镜稿（六格分镜.svg）。把 AI 生成的六格插画（2 列 × 3 行、方格）命名为"六格插画.png"放进本目录后，网页会自动优先显示它。</p>
+    <p><strong>制作说明：</strong>AI 助手创作示范；正式参赛请核对学校规则，由学生独立创作并如实保存过程。</p>
+    <div class="actions"><button type="button" onclick="window.print()">打印或保存为 PDF</button></div>
+  </footer>
+</main>
+</body>
+</html>
