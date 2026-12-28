@@ -1,0 +1,5 @@
+python3 make.py "$f.md"
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --user-data-dir="$PWD/profile" --no-pdf-header-footer --print-to-pdf="$PWD/a.pdf" "file://$PWD/a.html" 2>/dev/null
+pdftotext a.pdf - | tail -6
+pdftoppm -scale-to 540 -png a.pdf check
+ls check*
